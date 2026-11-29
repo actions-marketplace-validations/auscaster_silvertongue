@@ -3,9 +3,11 @@ import { test } from "node:test";
 import {
 	endingOf,
 	examplesOf,
+	formatExample,
 	featuredOf,
 	openingOf,
 	readProfiles,
+	readVoiceMarkdown,
 	section,
 	signaturesOf,
 	metadataSchema,
@@ -77,6 +79,36 @@ test("reads the example pool, with a draft on several lines", () => {
 	assert.equal(examplesOf(pool).length, 12);
 	assert.equal(examplesOf(pool)[11].draft, "Line one of it\nand line two, ending well.");
 	assert.equal(examplesOf(pool)[0].point, "Everyday point 1.");
+});
+
+test("editorial notes round-trip separately from multiline example text", () => {
+	const { voice, metadata } = profiles[0];
+	const last = {
+		point: "Everyday point 12.",
+		draft: "Line one\nand its ending.",
+		notice: "The reply concedes the useful detail.",
+	};
+	const plain = withExamples(voice, [
+		...distinct.slice(0, 11),
+		"Line one\n  and its ending.",
+	]);
+	const annotated = plain.replace(
+		formatExample({ point: last.point, draft: last.draft }),
+		formatExample(last),
+	);
+	validateProfile(metadata, annotated);
+	assert.deepEqual(examplesOf(annotated).at(-1), last);
+	assert.equal(examplesOf(annotated)[0].notice, undefined);
+	for (const bad of [
+		"",
+		"  > **Notice:** In the draft instead.",
+		"> **Notice:** A second note.",
+	]) {
+		const broken = bad
+			? annotated.replace("> **Notice:** ", bad + "\n> **Notice:** ")
+			: annotated.replace(last.notice, "");
+		assert.throws(() => validateProfile(metadata, broken), /Notice/);
+	}
 });
 
 test("rejects a pool of fewer than twelve examples", () => {
@@ -262,16 +294,31 @@ test("every voice has its own iconic example: a message of two sentences or more
 	const { example: _, ...without } = metadata;
 	assert.throws(() => validateProfile(without, voice));
 	const example = (change: Partial<typeof metadata.example>) =>
-		validateProfile({ ...metadata, example: { ...metadata.example, ...change } }, voice);
+		validateProfile(
+			{ ...metadata, example: { ...metadata.example, ...change } },
+			voice,
+		);
 	assert.throws(
-		() => example({ message: "One long sentence that runs on and on with no second sentence for the voice to work with at all" }),
+		() =>
+			example({
+				message:
+					"One long sentence that runs on and on with no second sentence for the voice to work with at all",
+			}),
 		/two sentences/,
 	);
-	assert.throws(() => example({ text: `${metadata.example.text} — then more.` }), /em dash/);
+	assert.throws(
+		() => example({ text: `${metadata.example.text} — then more.` }),
+		/em dash/,
+	);
 	const line = voice.match(/In (?:his|her|their) words: "([^"]+)"/)?.[1];
 	assert.ok(line);
-	assert.throws(() => example({ text: `${metadata.example.text} ${line}` }), /real line/);
-	const { mkdtemp, cp, readFile, writeFile, rm } = await import("node:fs/promises");
+	assert.throws(
+		() => example({ text: `${metadata.example.text} ${line}` }),
+		/real line/,
+	);
+	const { mkdtemp, cp, readFile, writeFile, rm } = await import(
+		"node:fs/promises"
+	);
 	const { tmpdir } = await import("node:os");
 	const { join } = await import("node:path");
 	const dir = await mkdtemp(join(tmpdir(), "silvertongue-example-"));
@@ -285,7 +332,10 @@ test("every voice has its own iconic example: a message of two sentences or more
 		const copied = JSON.parse(await readFile(path, "utf8"));
 		await writeFile(
 			path,
-			JSON.stringify({ ...copied, example: { ...copied.example, message: a.metadata.example.message } }),
+			JSON.stringify({
+				...copied,
+				example: { ...copied.example, message: a.metadata.example.message },
+			}),
 		);
 		await assert.rejects(readProfiles(dir), /share an example message/);
 	} finally {
@@ -339,12 +389,24 @@ test("rejects a pet phrase in more than two examples, and a doubled space", () =
 	const pet = (n: number) =>
 		withExamples(
 			voice,
-			distinct.map((d, i) => (i < n ? `${d} Cracking good show, ${names[i]}.` : d)),
+			distinct.map((d, i) =>
+				i < n ? `${d} Cracking good show, ${names[i]}.` : d,
+			),
 		);
 	assert.doesNotThrow(() => validateProfile(metadata, pet(2)));
-	assert.throws(() => validateProfile(metadata, pet(3)), /"cracking good show" appears in 3/);
 	assert.throws(
-		() => validateProfile(metadata, withExamples(voice, [...distinct.slice(0, 11), "Mike says hi.  Then goes."])),
+		() => validateProfile(metadata, pet(3)),
+		/"cracking good show" appears in 3/,
+	);
+	assert.throws(
+		() =>
+			validateProfile(
+				metadata,
+				withExamples(voice, [
+					...distinct.slice(0, 11),
+					"Mike says hi.  Then goes.",
+				]),
+			),
 		/doubled space/,
 	);
 });
@@ -359,21 +421,34 @@ test("a quarter of the pool at most lands a signature, one to a draft, and none 
 	const landing = (n: number, line = "one phrase") =>
 		withExamples(
 			signed,
-			distinct.map((d, i) => (i < n ? `${d} ${names[i]} ${line} ${names[(i + 5) % 12]}.` : d)),
+			distinct.map((d, i) =>
+				i < n ? `${d} ${names[i]} ${line} ${names[(i + 5) % 12]}.` : d,
+			),
 		);
 	assert.doesNotThrow(() => validateProfile(metadata, landing(3)));
 	assert.throws(() => validateProfile(metadata, landing(4)), /4 of 12 do/);
 	// A line inside a longer one lands with it, once.
-	assert.doesNotThrow(() => validateProfile(metadata, landing(1, "do you believe in miracles")));
-	assert.throws(() => validateProfile(metadata, landing(1, "one phrase or two phrase")), /lands two signatures/);
+	assert.doesNotThrow(() =>
+		validateProfile(metadata, landing(1, "do you believe in miracles")),
+	);
+	assert.throws(
+		() => validateProfile(metadata, landing(1, "one phrase or two phrase")),
+		/lands two signatures/,
+	);
 	const line = "A real line they said, once, on the record.";
 	const moved = withExamples(
-		voice.replace(section(voice, "Moves") as string, `- **The move:** how it works. In their words: "${line}"`),
+		voice.replace(
+			section(voice, "Moves") as string,
+			`- **The move:** how it works. In their words: "${line}"`,
+		),
 		[...distinct.slice(0, 11), `Lima alpha said ${line}`],
 	);
 	const cited = {
 		...metadata,
-		observations: [...metadata.observations, { trait: `The move: "${line}"`, sourceIds: [metadata.sources[0].id] }],
+		observations: [
+			...metadata.observations,
+			{ trait: `The move: "${line}"`, sourceIds: [metadata.sources[0].id] },
+		],
 	};
 	assert.throws(() => validateProfile(cited, moved), /uses the real line/);
 });
@@ -399,3 +474,72 @@ test("a voice can record the language it was studied in, by its tag, and English
 	assert.ok(!metadataSchema.safeParse({ ...metadata, language: "French" }).success);
 });
 
+test("standalone writing sections, paired examples and notes travel without catalogue admission data", () => {
+	const md = [
+		"## Lens",
+		"",
+		"Notice who has to wait.",
+		"",
+		"## Examples",
+		"",
+		"- **Point:** A volunteer stays late.",
+		"  **Draft:** Who gets to go home?",
+		"",
+		"> **Notice:** Ask who bears the cost.",
+		"",
+		"## Sources",
+		"",
+		"Private attribution.",
+	].join("\n");
+	const expected = {
+		technique: "## Lens\n\nNotice who has to wait.",
+		examples: [
+			{
+				point: "A volunteer stays late.",
+				draft: "Who gets to go home?",
+				notice: "Ask who bears the cost.",
+			},
+		],
+		signatures: [],
+		passages: [],
+	};
+	assert.deepEqual(readVoiceMarkdown(md), expected);
+	assert.deepEqual(
+		readVoiceMarkdown(
+			md + "\n## Passages\n> keep my CASE\n> and my next line\n\n> Another.",
+		).passages,
+		["keep my CASE\nand my next line", "Another."],
+	);
+	assert.throws(
+		() => readVoiceMarkdown(md + "\n## Passages\nA paraphrase."),
+		/blockquote/,
+	);
+	assert.deepEqual(
+		readVoiceMarkdown("\uFEFF" + md.replaceAll("\n", "\r\n")),
+		expected,
+	);
+	assert.deepEqual(readVoiceMarkdown("# Another name\n" + md), expected);
+	assert.throws(
+		() => readVoiceMarkdown(md + "\n## Lens\nSomething else."),
+		/Duplicate/,
+	);
+	assert.throws(
+		() => readVoiceMarkdown("## Sources\nOnly attribution."),
+		/writing section/,
+	);
+	assert.throws(
+		() => readVoiceMarkdown(md.replace("  **Draft:**", "**Response:**")),
+		/Notice|example|Examples/,
+	);
+	assert.throws(
+		() =>
+			readVoiceMarkdown("## Lens\nKind.\n## Examples\nAn unpaired sentence."),
+		/Point and its indented Draft/,
+	);
+	assert.throws(
+		() =>
+			readVoiceMarkdown("## Lens\nKind.\n## Signatures\nUnstructured phrase."),
+		/bold phrase/,
+	);
+	assert.throws(() => readVoiceMarkdown(md + "🪟".repeat(12_000)), /40,000/);
+});

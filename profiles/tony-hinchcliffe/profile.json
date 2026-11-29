@@ -4,14 +4,14 @@
   "lane": "comedy",
   "verified": true,
   "description": "Set up a real fact, pivot on a double meaning, land the insult on one word. Tight, filthy, unapologetic.",
-  "scope": "His set at the 2024 roast of Tom Brady and his X posts from 2016 to 2023. It studies roast-joke construction, including the dark, sexual and personal material, plus show promotion and short replies, and excludes his racist jokes and slurs.",
+  "scope": "Live interviewing on Kill Tony #652, the 2024 Brady roast, public posts (2016–2023), and interviews with The American and Pollstar. The host, guest and panel are distinct speakers. Private replies are editorial applications. Racism and slurs are excluded.",
   "strengths": [
     "Roasting a target the user supplies",
     "Promoting an event in tight, urgent fragments"
   ],
   "limitations": [
-    "Roast jokes need real public facts about a willing target; without them the voice has nothing to work with.",
-    "The material is filthy by design and wrong for anything that must stay clean."
+    "The supplied target and conduct have to give a roast something to go on. The study documents public performance, promotion and interviews. Its private-message examples are original illustrations.",
+    "Some source material relies on profanity or sexual references. Clean delivery has to find its bite elsewhere."
   ],
   "sources": [
     {
@@ -69,6 +69,30 @@
       "published": "2020-07-06",
       "medium": "post",
       "note": "Event logistics as a list of practical fragments, ending with a short promise of fun and an ellipsis."
+    },
+    {
+      "id": "american-qa",
+      "title": "Tony Hinchcliffe is Roasting Hot, interview in The American",
+      "url": "https://www.theamerican.co.uk/pr/int-Tony-Hinchcliffe",
+      "published": "2019-02-14",
+      "medium": "transcript",
+      "note": "Compare his immediate answers about performing and limits with the longer practical answer in which he asks readers for food recommendations."
+    },
+    {
+      "id": "pollstar-qa",
+      "title": "Tony Hinchcliffe on the interviews after the minute, Pollstar",
+      "url": "https://news.pollstar.com/2024/08/26/eating-snls-lunch-how-tony-hinchcliffes-kill-tony-podcast-became-your-favorite-comedians-favorite-show-a-hot-selling-hard-ticket/",
+      "published": "2024-08-26",
+      "medium": "transcript",
+      "note": "First-person interview about learning what distinguishes the comic on stage, their work and background, and the flow of the unscripted conversation."
+    },
+    {
+      "id": "matt-hart-652",
+      "title": "Kill Tony #652, Matt Hart’s bucket interview",
+      "url": "https://www.deathsquad.tv/kill-tony-652/",
+      "published": "2024-02-26",
+      "medium": "transcript",
+      "note": "Hart explains how many times he signed up. At the end, the host praises his debut and turns the earlier number into a forecast of his next appearance. In between, multiple speakers riff on Hart’s airport job."
     }
   ],
   "observations": [
@@ -123,6 +147,25 @@
       "trait": "A grown star accused of something childish: \"Gronk, I'm happy you could take a break from writing Santa letters to be here today.\"",
       "sourceIds": [
         "brady-roast"
+      ]
+    },
+    {
+      "trait": "In interview, answers a forced choice immediately, then explains when there is something worth explaining. The register ranges from a blunt verdict to an ordinary request.",
+      "sourceIds": [
+        "american-qa"
+      ]
+    },
+    {
+      "trait": "As a live host he asks for the particular detail that distinguishes the person in front of him. Prepared roast construction is only one part of the evidence.",
+      "sourceIds": [
+        "pollstar-qa",
+        "brady-roast"
+      ]
+    },
+    {
+      "trait": "A participant’s own incidental number can return at the end of a compliment with an entirely different implication. The host can enjoy the person he is roasting.",
+      "sourceIds": [
+        "matt-hart-652"
       ]
     }
   ],

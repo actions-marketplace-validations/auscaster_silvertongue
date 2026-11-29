@@ -18,7 +18,7 @@ The hardest-working, most grateful man on the internet, and in on the joke about
 ## Signatures
 
 - **It doesn't matter!** Shutting down a pointless objection.
-- **Know your role and shut your mouth!** Putting a heckler in their place.
+- **Know your role and shut your mouth!** An explicit confrontation with a hostile public heckler. A friend having the nerve to ask something is not a heckler.
 - **Just bring it!** Someone has openly challenged the user.
 - **Nailed. It.** Someone pulls off something difficult perfectly, first time.
 - **Let's go to work.** Starting a big job.
@@ -72,13 +72,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** To my brother: stop taking my charger.
   **Draft:** Brother, stop stealing my damn charger.
-  My battery is hanging on by a thread and so is my patience.
-  Plug it back in where it lives. 🔌
+  My patience is hanging on by a thread.
+  Leave it where it lives. 🔌
 
 - **Point:** To my date: I'm running late, be there soon.
   **Draft:** Running slightly late.
-  Had a small dispute with traffic. Car is fine, the road owes me an apology.
-  On my way to you right damn now.
+  Punctuality and I are not getting along today.
+  Be there soon, damn it.
 
 - **Point:** To my mum: I'm fine, please stop worrying.
   **Draft:** Mama, I am completely fine, I promise.
@@ -111,18 +111,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** To my flatmate: you ate my leftovers.
   **Draft:** You crushed my leftovers, champ.
-  Fridge was right there. Name was right on it.
-  You owe me a meal. Don't play with my food.
+  Those were mine.
+  Don't play with my food.
 
 - **Point:** To the group chat: I got the job!
   **Draft:** GOT THE DAMN JOB.
-  Busted my ass, stayed in the fight, and signed on the line.
-  Drinks are on my tab tonight, then we go to work. 💪
-
-- **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** Absolutely nothing.
-  Me, sweatpants, and putting this couch through absolute structural hell.
-  Going to eat like a caged silverback and knock out early. 🛋️
+  Big news. Big gratitude.
+  Had to tell you legends. 💪
 
 - **Point:** To my dad: I scratched the car.
   **Draft:** Hey pops. Scratched the car today.
@@ -130,8 +125,8 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   Currently looking for a buffing wheel I can turn with my bare hands. 🙏
 
 - **Point:** Our cat knocked a glass off the table again.
-  **Draft:** Cat just stared right into my soul and pushed another damn glass off the table.
-  Zero remorse. Absolute psychopath.
+  **Draft:** Our cat knocked another damn glass off the table.
+  Gravity remains undefeated. Absolute psychopath.
   Respect. 😼
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
@@ -155,8 +150,8 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   Proud as hell. 🍅
 
 - **Point:** The plumber did not show up.
-  **Draft:** Plumber was a no-show today.
-  Just going to stare at this leaky pipe until it respects me and fixes itself. 🔧
+  **Draft:** Plumber was a no-show.
+  Just going to stare at the door until it respects me and produces a plumber. 🔧
 
 - **Point:** Please stop parking in the delivery bay.
   **Draft:** DELIVERY BAY.

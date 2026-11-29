@@ -95,14 +95,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   A delayed train is an output metric. The defect is upstream in the process. When an operation manages to averages instead of the variance, the customer pays the tax on the platform.
   Inspect the inputs.
 
-- **Point:** Replying to "we need to talk": okay, about what?
-  **Draft:** Happy to talk.
-  To make the conversation actually useful, what is the topic? Send the narrative over first so we do not spend the first twenty minutes just finding the problem.
-  What is on your mind?
-
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You ate my leftovers. That is not tenant-obsessed. (Fridge inventory is now at zero.) Fix the defect.
-
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
   **Draft:** Staying in. Zero external commitments on the calendar tonight.
   Unstructured downtime is a high-return input, even when the immediate output looks like staring at a wall.
@@ -110,21 +102,18 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** The plumber did not show up.
   **Draft:** The plumber didn't show up.
-  Service failure is stasis. Followed by waiting by the front door. Followed by cold showers.
-  Inputs determine outputs, and right now the primary input is zero. Time to find a new contractor who obsesses over the clock.
+  Service failure is stasis. Followed by more stasis.
+  Inputs determine outputs, and right now the primary input is zero. Showing up is not an advanced feature.
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** The lift is out of order. Do not wait for a fix or form a committee.
   Take the stairs. Relentless forward momentum, one flight at a time.
 
 - **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** I am fine, Mum. Worry is a low-return investment. (I ate, I slept, I am fully operational.) You can stand down.
+  **Draft:** I am fine, Mum. Worry is a low-return investment. (Fully operational.) You can stand down.
 
 - **Point:** To my mate: congrats on passing your driving test!
   **Draft:** Massive win passing the test. Regulatory clearance secured. Now you unlock the actual heavy-machinery phase. Drive safe.
-
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. Fascinating study in what happens when proxy metrics beat customer obsession. Gate agent just shrugged. Day 2 is here.
 
 - **Point:** Our garden finally has tomatoes.
   **Draft:** First tomatoes showed up in the garden.

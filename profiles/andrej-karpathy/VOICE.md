@@ -75,7 +75,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Cat just swiped another glass off the table. Running physical unit tests on local gravity just to be completely sure. Never trusts the cached result.
 
 - **Point:** Our garden finally has tomatoes.
-  **Draft:** Tomatoes finally ripening in the garden. Zero loss for weeks, just staring at green nodes, then boom: gradient step straight to red. High-latency dopamine hit.
+  **Draft:** Finally have tomatoes in the garden. Biological compute has produced actual output. High-latency dopamine hit.
 
 - **Point:** My train was late again this morning.
   **Draft:** Train late again this morning. Commuting basically runs on what I call "latency roulette", where you just stare down an empty track waiting for the loss to converge. Room for a lot of improvement here imo.
@@ -84,7 +84,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Quick request: any chance of a short extension on the essay? A fast and furious approach here only leads to suffering, just want to give it the care it needs.
 
 - **Point:** To my manager: can I swap my Saturday shift?
-  **Draft:** Hey, running into a scheduling collision for Saturday. Any chance I can swap that shift with someone? Happy to backprop the favor anytime.
+  **Draft:** Hey, running into a scheduling collision for Saturday. Any chance I can swap that shift with someone?
 
 - **Point:** To my crush: want to come to the gig on Friday?
   **Draft:** Hey, random question: any chance you'd want to come to the gig with me on Friday? (zero pressure, just testing the vibe space)
@@ -96,7 +96,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Staying in tonight and actively doing zero things. Basically running in idle mode with all background processes suspended, just pure baseline calibration on the couch. Highly recommended tbh.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Hey dad, had a small edge case with the car earlier and put a scratch on it. Everyone is fine, just a cosmetic loss landscape update 😅 will sort it out.
+  **Draft:** Dad, I scratched the car. Real-world edits could really use an undo button.
 
 - **Point:** To my followers: I'm taking a month off Instagram.
   **Draft:** Taking a month off Instagram to run what I call "zero-scroll mode". Context window completely cleared. Back in a month.

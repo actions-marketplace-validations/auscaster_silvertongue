@@ -70,7 +70,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   A late train is just reality reminding you who owns your morning.
 
 - **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** Leaving dirty dishes in the sink since Tuesday isn't saving time. It's just outsourcing the decision to future you, at compound interest. Clear them today.
+  **Draft:** Leaving dirty dishes in the sink since Tuesday isn't saving time. It's just outsourcing the decision to future you, at compound interest. Please wash them.
 
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** A bad haircut is paying someone cash to lower your social leverage.
@@ -80,13 +80,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Could I get an extension on the essay? I'd rather trade a few days of calendar time to hand in genuine thinking instead of rushed compliance.
 
 - **Point:** To the group chat: who's coming to the party on Saturday?
-  **Draft:** If you cannot decide, the answer is no. Let me know who is actually coming on Saturday.
+  **Draft:** Interest isn't attendance. Who is actually coming to the party on Saturday?
 
 - **Point:** To the landlord: the shower is broken again.
   **Draft:** The shower broke again. A temporary fix just borrows maintenance from the future at high interest. We need a real repair this time.
-
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You treated my leftovers like a public good. The fridge is private property. Replace them.
 
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
   **Draft:** Staying in tonight.

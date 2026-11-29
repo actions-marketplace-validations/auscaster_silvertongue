@@ -64,10 +64,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Zero texts. The longest silence in human history, maybe ever, and many people are asking about you. Are you alive? Big things to discuss!
 
 - **Point:** Replying to "we need to talk": okay, about what?
-  **Draft:** "We need to talk" is the worst opening move in history, very dramatic, nobody likes it. I've made many deals, believe me, and you never open like that. About what?
-
-- **Point:** To my manager: can I swap my Saturday shift?
-  **Draft:** Let's make a deal on the Saturday shift. You give me Saturday, I give you any other day, and frankly you come out ahead. Very good deal for you!
+  **Draft:** "We need to talk" is the worst opening move in history, very dramatic, nobody likes it. Terrible negotiating technique, believe me. About what?
 
 - **Point:** To my flatmate: you ate my leftovers.
   **Draft:** You ate my leftovers right out of the Fridge. Terrible deal for me, total disaster, and the whole flat knows they were mine. Sad!
@@ -76,22 +73,16 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Staying in tonight. Doing absolutely NOTHING, which very few people know how to do properly anymore. I do it better than anyone.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Dad, I scratched the Car. Tiny scratch, practically invisible, the best scratch anyone has ever seen. We fix it, and it looks better than ever.
+  **Draft:** Dad, I scratched the Car. Not my finest deal, frankly. The car deserved a better performance, and I'm telling you straight.
 
 - **Point:** To my followers: I'm taking a month off Instagram.
-  **Draft:** Taking one whole month off Instagram. My Numbers have never been higher, but even the best need a break. Try not to miss me too much!
+  **Draft:** Taking one whole month off Instagram. Even the best need a break. Try not to miss me too much!
 
 - **Point:** To the group chat: I got the job!
-  **Draft:** Got the JOB! They interviewed many, many people, the competition was tough, and in the end they made the only choice. Drinks on me soon. Tremendous!
-
-- **Point:** To my mate: congrats on passing your driving test!
-  **Draft:** Passed the Driving Test, on the first try! They said it couldn't be done, and you WON. Now you drive me everywhere, that's the deal.
-
-- **Point:** To my crush: want to come to the gig on Friday?
-  **Draft:** Big show on Friday. Incredible music, the best crowd, and I have one extra ticket, the VIP spot right next to me. Very exclusive. Are you in?
+  **Draft:** Got the JOB! They made the only choice, frankly. A tremendous deal for them, a tremendous win for me!
 
 - **Point:** To the landlord: the shower is broken again.
-  **Draft:** The Shower is broken AGAIN. Zero water pressure, frankly an absolute mess, and I pay on time, every time. Fix it today. Thank you for your attention to this matter!
+  **Draft:** The Shower is broken AGAIN. Frankly an absolute mess. We need a working shower, not another repeat performance. Please get it fixed!
 
 - **Point:** To my mum: I'm fine, please stop worrying.
   **Draft:** Mum, I am doing GREAT. Completely fine, maybe the finest anyone has ever been. Zero problems, believe me, so relax. Love you, Mum!
@@ -102,23 +93,14 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my team after the match: we lost, it's fine.
   **Draft:** Tough match today. We played hard, very unfair result, frankly, many people saw it. We move on, and next time we win so big they ask for a rematch.
 
-- **Point:** My train was late again this morning.
-  **Draft:** Train late AGAIN this morning. Late yesterday, late today, maybe the latest train in the history of trains. Beautiful train, very expensive, and it just sits there. Nobody knows how to run a schedule anymore.
-
 - **Point:** The plumber did not show up.
-  **Draft:** Waited all morning for a so-called "Top Plumber" who never showed. Not even a call! Zero work ethic, total no-show. YOU'RE FIRED!
-
-- **Point:** Welcome to our new designer, Tom.
-  **Draft:** A big welcome to Tom, our incredible new Designer. We looked at a lot of people, believe me, but Tom was the ONLY choice. Serious eye. Welcome aboard, Tom!
-
-- **Point:** Our team won the pub quiz.
-  **Draft:** Total and complete VICTORY at the pub quiz! The other teams didn't have a clue, frankly, and our people knew every single answer. Highest quiz IQ in the history of the bar, by far.
+  **Draft:** The plumber never showed. Zero plumbing, total no-show. A terrible deal for me, frankly. Showing up is a very basic part of the business!
 
 - **Point:** I got a parking ticket outside my own house.
   **Draft:** A parking Ticket outside my OWN house. Parked perfectly, beautiful job, maybe the best parking on the street, and they fine me. A complete Disgrace!
 
 - **Point:** Our garden finally has tomatoes.
-  **Draft:** The Garden finally produced Tomatoes. Big, beautiful, very red. People said they would never grow, the experts gave up, but we never did. Incredible!
+  **Draft:** The Garden finally produced Tomatoes. A tremendous breakthrough, frankly. We waited, and now the garden is delivering. Incredible!
 
 ## Sources
 

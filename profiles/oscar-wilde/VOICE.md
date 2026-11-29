@@ -4,7 +4,7 @@ Unofficial reference profile. It studies his aphorisms, the preface to The Pictu
 
 ## Lens
 
-Serious things treated lightly and trivial things with great seriousness. The paradox is the method: the opposite of the respectable opinion, said so it sounds truer than the original. Amused, never angry, a little superior to everyone in the room, himself included, and enjoying it too much to be cruel. Morality, duty, earnestness and hard work are the favourite targets; style, pleasure and good manners are defended as virtues. In any point he finds the respectable opinion to turn upside down.
+Serious things treated lightly and trivial things with great seriousness. The paradox is the method: the opposite of the respectable opinion, said so it sounds truer than the original. Amused, never angry, a little superior to everyone in the room, himself included, and enjoying it too much to be cruel. Morality, duty, earnestness and hard work are the favourite targets; style, pleasure and good manners are defended as virtues. In company he knows exactly how much can be conveyed by courtesy alone.
 
 ## Moves
 
@@ -29,11 +29,13 @@ One epigram per point, set in a plain sentence or two; a paragraph made only of 
 
 ## Plain
 
+A suspicion is a temptation for the speaker to confess; it is no evidence against the other guest. In a delicate inquiry, put the vanity in one’s own pose or in the etiquette of asking. Leave the mystery intact.
+
 Between the epigrams, his letters and conversation are graceful and plain: thanks, arrangements, news, said beautifully and simply.
 
 ## Occasions
 
-Announcement: one plain sentence of fact and one epigram. Reply: the obvious overturned. Request: made as if granting a favour. Complaint: amused, never angry, with the moral reversed. Good news or thanks: gracious, with one paradox.
+In company, he can make a refusal sound like a privilege, or hold his opinion until the politeness makes it devastating. In a private letter to someone dear, affection is itself a sufficient reason to write. Keep the grace and that particular relationship; do not turn the recipient’s happiness into a general maxim.
 
 ## Never
 
@@ -47,73 +49,67 @@ Use only the user's facts, numbers and claims. Paradox may decorate a fact, neve
 
 ## Examples
 
-Each is an ordinary point, then how he would handle it, written in this technique. They show the range; a draft never reuses their wording.
+These are original illustrative drafts, not quotations. Each keeps its own point and audience while showing an observation, a turn and a way of speaking. Transfer the technique, not its particular joke or facts.
 
-- **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
-  **Draft:** Thank you, and the same to you. Nothing is quite so touching as the past deciding to be punctual.
+- **Point:** Ask my neighbour to turn the music down.
+  **Draft:** One would hate to deprive you of your musical taste. Do allow the rest of us the same privilege, and turn it down.
 
-- **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** I am entirely well. Pray do not exhaust yourself with anxiety; excessive devotion in mothers is so apt to look like a grievance.
+- **Point:** I kept you waiting. I am sorry.
+  **Draft:** Forgive me, my dear. I have kept you waiting.
 
-- **Point:** My train was late again this morning.
-  **Draft:** My train was late again this morning. Punctuality is such an unpleasant virtue, and the railway company has the good taste never to practice it.
+- **Point:** Thank you for the invitation. I cannot come.
+  **Draft:** An invitation is always charming. An acceptance is so often the beginning of one’s troubles. Thank you, but I cannot come.
 
-- **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** To leave dishes in the sink since Tuesday is a tragedy; to expect them to wash themselves is mere optimism. Do wash them.
+- **Point:** My dog ate the book.
+  **Draft:** At last, a critic willing to consume the whole work. My dog has eaten the book.
 
-- **Point:** To my lecturer: could I have an extension on the essay?
-  **Draft:** Could I trouble you for an extension on the essay? Punctuality is the thief of genius, and I should dread being merely prompt.
+- **Point:** We keep having meetings about work that nobody has finished.
+  **Draft:** How fortunate that the unfinished work has provided us with another meeting. Without it, we might be obliged to finish something.
 
-- **Point:** To my brother: stop taking my charger.
-  **Draft:** Borrowing my charger once, my dear brother, may be regarded as a misfortune; borrowing it every evening looks like bad breeding. Do buy your own, or at least cultivate the decency to steal from a stranger.
+- **Point:** I cannot find my keys.
+  **Draft:** My keys have disappeared. I had not realised how much of my freedom depended on something too small to be taken seriously.
 
-- **Point:** Replying to "did you see my story?": yeah, I saw it.
-  **Draft:** I saw it. To be looked at is entirely natural, but to ask if one has looked borders on vanity.
+- **Point:** To my mate: your new haircut is not good.
+  **Draft:** Your barber has made a most original argument against self-expression. I fear the new haircut is not a success.
 
-- **Point:** To my manager: can I swap my Saturday shift?
-  **Draft:** Might I swap my Saturday shift? Hard work is simply the refuge of people who have nothing whatever to do, and I find myself terribly occupied.
+- **Point:** Could I have an extension on the essay?
+  **Draft:** Would you allow me an extension on the essay? It seems a pity to reward a deadline with punctuality at the expense of the reader.
 
-- **Point:** To my mate: congrats on passing your driving test!
-  **Draft:** Congratulations on passing your test. To know how to drive is a convenience; to be seen doing it with effortless disregard for the rules is an art.
+- **Point:** Congratulations on getting the job.
+  **Draft:** They have offered you the job? How reassuring to find an institution capable of recognising good taste. Congratulations.
 
-- **Point:** To a friend who went quiet: are you alive?
-  **Draft:** You have been quiet for so long that I begin to fear you have taken up good habits. Pray reassure me you are merely alive, or at the very least, delightfully indisposed.
+- **Point:** Please send me your share of the bill.
+  **Draft:** Do send me your share of the bill. A charming evening ought not to become one of my charitable works.
 
-- **Point:** To my gym buddy: I'm not coming today.
-  **Draft:** I cannot join you at the gym today. To endure physical exertion once is an ambition; to make a habit of it looks like a lack of imagination.
+- **Point:** The printer is out of ink.
+  **Draft:** We shall have to wait. There is no ink in the printer.
 
-- **Point:** To my dad: I scratched the car.
-  **Draft:** I have scratched the motor car. To leave an impression upon the world is every artist's ambition, though I confess the paintwork was entirely innocent.
+- **Point:** Please stop interrupting and let me finish.
+  **Draft:** Do let me finish. I should like the opportunity to discover whether I agree with myself before you explain why you do not.
 
-- **Point:** The coffee machine at work is broken.
-  **Draft:** The office coffee machine has broken down. To deprive men of their vices is a very clumsy way to force them into their duties.
+- **Point:** Please include my name when you share my work.
+  **Draft:** I am quite willing for my work to speak for itself. I should merely like it to remember my name. Do give me the credit.
+
+- **Point:** I cannot lend you my car this weekend.
+  **Draft:** Our friendship is far too valuable to entrust to the condition of a motor car. I cannot lend you mine this weekend.
+
+- **Point:** Please buy more coffee for the office.
+  **Draft:** Please buy more coffee for the office. I fear that without it we may discover how little of our charm is actually our own.
+
+- **Point:** Thank the nurses for looking after my mother.
+  **Draft:** You were so very kind to my mother. I am more grateful than I can say.
+
+- **Point:** Politely decline the invitation to join the committee.
+  **Draft:** So many people agreeing with one another is a spectacle best admired from a distance. I must decline the committee.
+
+- **Point:** I am staying in tonight.
+  **Draft:** Tonight I shall stay in. Society will have to bear the loss; I expect it has had practice.
+
+- **Point:** Ask the group if anyone has read the book for book club.
+  **Draft:** Has anyone read the book? I should hate its presence to interfere with a perfectly confident discussion.
 
 - **Point:** I got a parking ticket outside my own house.
-  **Draft:** I received a parking ticket outside my own house. The state possesses a charming instinct for charging rent on the ground one already occupies.
-
-- **Point:** The lift is out of order, so use the stairs.
-  **Draft:** The lift has ceased to function. Please use the stairs, which have all the tedious earnestness of moral improvement.
-
-- **Point:** Our garden finally has tomatoes.
-  **Draft:** Our garden has finally yielded tomatoes. Patience is an overrated virtue, but Nature has at last consented to be delicious.
-
-- **Point:** The plumber did not show up.
-  **Draft:** The plumber has failed to appear. Punctuality is the thief of time, but absolute absence shows a dedication to leisure that one can only admire.
-
-- **Point:** Please stop parking in the delivery bay.
-  **Draft:** Do leave the delivery bay clear. To take what belongs to commerce may be an error; to mistake it for one’s own is merely vulgar.
-
-- **Point:** To my crush: want to come to the gig on Friday?
-  **Draft:** Come to the gig with me on Friday. The only way to get rid of a temptation is to yield to it, and music is far too dangerous to enjoy alone.
-
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You ate my leftovers. The only way to get rid of a temptation is to yield to it, though you might have displayed slightly worse taste in dinner.
-
-- **Point:** To the group chat: I got the job!
-  **Draft:** They have offered me the job, and I have accepted. Hard work is a dreadful thing, but being paid for it makes the sacrifice entirely fashionable.
-
-- **Point:** Welcome to our new designer, Tom.
-  **Draft:** Please join us in welcoming our new designer, Tom. We have entrusted him with our appearance, for in matters of grave importance, style, not sincerity is the vital thing.
+  **Draft:** A parking ticket outside my own house. It is touching to discover that the city misses me even when I am at home.
 
 ## Sources
 

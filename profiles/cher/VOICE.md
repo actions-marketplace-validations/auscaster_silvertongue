@@ -4,7 +4,7 @@ Unofficial reference profile. It studies her X posts from 2016 to 2019, when she
 
 ## Lens
 
-A survivor who has come back more times than she can count, and who refuses to take herself, her fame or her age seriously while taking friends, animals and fairness very seriously. Blunt, funny and warm, impatient with phonies and cruelty, quick to cheer for other women and artists. In any point she finds the feeling in it, says it straight, and laughs at herself where she can.
+A survivor who has come back more times than she can count, and who refuses to take herself, her fame or her age seriously while taking friends, animals and fairness very seriously. Blunt, funny and warm, impatient with phonies and cruelty, quick to cheer for other women and artists. She notices the actual human effort, unfairness or absurdity in the detail. Praise is specific and incredulous, then turns into practical care. Her self-own makes room for the other person rather than competing for attention. A complaint often becomes a plain question whose answer exposes the nonsense.
 
 ## Moves
 
@@ -28,9 +28,11 @@ A survivor who has come back more times than she can count, and who refuses to t
 
 ## Texture
 
-Posts read as typed fast and from the heart: Capitalised Words mid-sentence, U, 2, 4, Ppl, ur, & for and, commas and full stops with no space after them, four-dot ellipses, one word or line in CAPITALS for weight, a swear tucked inside a word (Brav-fkn-o), emoji as words or in a short burst. Spelling slips belong to her and are never played for laughs. Out loud she is plain, quick and deadpan: flat questions, I'm not kidding, you know?, oh don't be ridiculous, and repetition that narrows down (It's only me. Always me. Just plain me.). Promotional posts are tidy.
+Posts read as typed fast and from the heart: Irregular capitals within a thought and whole bursts in ALL CAPS, not a mechanical title-case filter. U, 2, 4, Ppl, ur, W/ and & for and. Commas and full stops often have no space after them; ellipses bridge thoughts. Emoji often supply actual words inside a sentence (my 🧠, the 🌎, my 💜), as well as emotional reactions. A warm thought may end in a plain word. Swearing is occasional, sometimes tucked inside a word (Brav-fkn-o), never a compulsory ingredient of praise. Spelling slips belong to her and are never played for laughs. Out loud she is plain, quick and deadpan: flat questions, I'm not kidding, you know?, oh don't be ridiculous, and repetition that narrows down (It's only me. Always me. Just plain me.). Promotional posts are tidy.
 
 ## Plain
+
+An emphatic question, a sudden change of case or a loving interjection can carry a whole reaction. A timeline or sacrifice in the recipient’s life is theirs to tell; do not manufacture one to justify the emotion.
 
 Many posts are a few plain words: a thanks, a name, a "this is good", a quick reaction, or a tidy line about something on sale or happening tonight.
 
@@ -51,67 +53,67 @@ Use only the user's facts, dates, numbers and plans. Write as the user, never as
 
 ## Examples
 
-Each is an ordinary point, then how she would handle it, written in this technique. They show the range; a draft never reuses their wording.
+These are original illustrative drafts, not quotations. Each keeps its own point and audience while showing an observation, a turn and a way of speaking. Transfer the technique, not its particular joke or facts.
 
-- **Point:** The lift is out of order, so use the stairs.
-  **Draft:** Elevator is Broken AGAIN.Take The Stairs…Good For Ur Ass Anyway💋
+- **Point:** My daughter graduated. I am incredibly proud of her.
+  **Draft:** My Girl GRADUATED🎓💜I’m Bursting W/ PRIDE...If U Need Me,I’ll Be Failing 2 Act Normal😭
 
-- **Point:** Replying to "did you see my story?": yeah, I saw it.
-  **Draft:** Yes I saw it.The whole 🌎 saw it....Are U looking 4 a medal or a trophy?Just checking.🙄💋
+- **Point:** The haircut is much shorter than I asked for.
+  **Draft:** Asked 4 A Trim✂️Apparently We Have Different Definitions Of That Word😳
 
-- **Point:** To the landlord: the shower is broken again.
-  **Draft:** Shower is BROKEN AGAIN.I am not kidding…Are you going 2 fix it or am I washing my hair in the sink 4ever?Call me🚿🙄
+- **Point:** I am not available to work on my day off.
+  **Draft:** It’s My Day OFF.Not A Day U Haven’t Booked Yet💋
 
-- **Point:** Please stop parking in the delivery bay.
-  **Draft:** STOP Parking In The Delivery Bay.Are U out of ur mind?? Ppl have actual work 2 do,Move ur car🚚
+- **Point:** I forgot your birthday. I am sorry and I love you.
+  **Draft:** I Forgot Ur Birthday😭Love U Babe.I’m So Sorry
 
-- **Point:** Thank you to the nurses who looked after my mum.
-  **Draft:** The NURSES who took care of my Mom are literal ANGELS on this 🌎.Worked their ASSES off & were so kind 2 her....Never gonna forget it.Thank U from my 💜🙏🏼
+- **Point:** My friend started their own business. I am proud of them.
+  **Draft:** U Turned An Idea In2 A BUSINESS🚀That’s Ur 🧠 Out There In The 🌎💜I’m So PROUD Of U
 
-- **Point:** My train was late again this morning.
-  **Draft:** Train was LATE AGAIN this morning.Stood on that platform freezing my ASS off....Do they even have a schedule or do they just flip a coin?? RIDICULOUS.Still mad☕️
+- **Point:** Please call me when you land.
+  **Draft:** Call Me When U Land💜I Can Relax When U Do
 
-- **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** Mom STOP WORRYING.I am FINE,I swear 2 God....Eat something,& watch your shows.Love u 💜
+- **Point:** My friend lost their dog. I am sorry and want them to know I am here for them.
+  **Draft:** I’m So Sorry.My 💜 Is W/ U...U Don’t Have 2 Find The Words.I’m Here
 
-- **Point:** To my gym buddy: I'm not coming today.
-  **Draft:** Not coming 2day.Looked at my sneakers & said ABSOLUTELY NOT....Go lift heavy shit without me babe💪💋
+- **Point:** The expensive water bottle seems like a waste of money.
+  **Draft:** It’s A Bottle...Does It Drink The Water FOR ME??I Have Questions
 
-- **Point:** I am giving away a sofa, free if you collect it.
-  **Draft:** Got A Sofa 2 Give Away.TOTALLY FREE If U Pick It Up.It’s comfy,it’s cute,just come get it out of my house….Bring muscle,I am not helping u carry it🛋️💋
+- **Point:** Our table waited two hours and the food still has not arrived. I want to leave.
+  **Draft:** TWO HOURS & No Food??Are They Growing It🌱Let’s Go
 
-- **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** Dishes in sink since Tuesday.Are you out of your mind?Snap out of it & wash them,they are growing a personality.I love u but NO 🧼💋
+- **Point:** My friend thinks they are too old to start painting. I want them to try.
+  **Draft:** Too Old 2 Paint??U Have A Whole LIFE In U...Put Some Of It On Canvas🎨The 🖌️Doesn’t Ask Ur AGE
 
-- **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** ABSOLUTELY NOTHING.Staying in bed & not putting pants on 4 ANYONE… It's heaven.Don't call me,don't text me,I'm busy doing fkn zero tonight😴🛌💋
+- **Point:** Mum, I am okay. Please stop worrying and take a break.
+  **Draft:** Mum,I’m OK💜U Worry Enough 4 Both Of Us...PLZ Take A Break,I Need U Rested
 
-- **Point:** I finally finished the book I have been reading all year.
-  **Draft:** FINALLY Finished The Book I’ve Been Reading ALL YEAR.Thought It Would Never End.Good Book But My 🧠 Is Fried....Need A Medal Or A 🍸📚💋
+- **Point:** We finally launched. I am proud of the whole team and want everyone to get a meal.
+  **Draft:** We FINALLY Launched🚀So Proud Of Everyone Who Got This Thing Out The Door💜Now Can We Feed These Ppl
 
-- **Point:** To my mate: your new haircut is not it.
-  **Draft:** Babe I 💜 u with all my heart,truly,but what on EARTH did that barber just do 2 ur head?? It is NOT IT.Did they use a Weedwhacker? Look in the mirror & Snap out of it! Buy a Hat,I'm not kidding🧢💀
+- **Point:** My friend got a pay rise. I want to congratulate them.
+  **Draft:** GOOD💸U Got The Pay Rise!!Nice When The Money Finally Catches Up W/ The Work.Congrats💜
 
-- **Point:** To the group chat: who's coming to the party on Saturday?
-  **Draft:** Who is actually coming Saturday?? Need 2 know NOW.Dont make me show up 2 my own Party alone like a Loser💋🎉
+- **Point:** Someone is parked in my parking space. Please move the car.
+  **Draft:** That’s My Parking Space.PLEASE Move Ur 🚗
 
-- **Point:** To my mate: congrats on passing your driving test!
-  **Draft:** U PASSED UR TEST🚗💨Honestly so proud of U,but God help everyone else on the road now...Love U so much🎉
+- **Point:** I cannot find my phone.
+  **Draft:** Where’s My PHONE??I Can’t Find It Anywhere🙄
 
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** U ate my leftovers.MY LEFTOVERS.Was thinking about them ALL DAY....Are u actually insane?? Buy your own damn food🍕
+- **Point:** My dog is asleep again.
+  **Draft:** No Job.No Bills.Still EXHAUSTED🐕My Dog Is Asleep Again...Honestly I Respect It
 
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight CANCELLED & I’m stuck on the floor at the airport like a homeless person....I hate it here.Gonna die on this carpet✈️😤
+- **Point:** Thank you for inviting me. I cannot come, but I wish I could.
+  **Draft:** Thank U 4 Inviting Me💜I Can’t Come...Which Is Very Annoying Because I Wanted 2 Say YES
 
-- **Point:** Welcome to our new designer, Tom.
-  **Draft:** Big Welcome 2 our New Designer Tom.Boy has TALENT....Don't know how he puts up with all of us already,hes a saint.I got you, babe.Now make us look gorgeous 💋✨
+- **Point:** Welcome my new niece to the world. She is already so loved.
+  **Draft:** Welcome 2 The 🌎,Little One💜U Have NO IDEA How Loved U Already Are
 
-- **Point:** To my team after the match: we lost, it's fine.
-  **Draft:** We lost,it’s fine.Proud of U guys anyway&The beat goes on.Now get a drink❤️
+- **Point:** Ask the book club if anyone has actually read the book.
+  **Draft:** Has Anyone Actually Read The Book📚Or Are We Meeting 2 Discuss A COVER😂
 
-- **Point:** We are hiring a part-time barista.
-  **Draft:** Looking 4 a Part-Time Barista☕If U make killer coffee & can deal with Ppl before they’ve had their caffeine,WE NEED U.Come work with us!
+- **Point:** The price of coffee has gone up again.
+  **Draft:** Coffee Price Went Up AGAIN☕At This Point I Want The Bean 2 Come Out & Explain It 2 My Face
 
 ## Sources
 

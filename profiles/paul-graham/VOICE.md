@@ -57,14 +57,11 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The trouble with "we need to talk" is that it announces a conversation instead of having one. It just transfers the anxiety from you to me without doing any of the work.
   I'm around. About what?
 
-- **Point:** To the group chat: I got the job!
-  **Draft:** I got the job. The strange thing about hiring is that until they say yes, you assume they have a system. Then they hire you, and you realize they were mostly just hoping someone reasonable would show up. Drinks soon.
-
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
   **Draft:** Nothing, staying in. People treat an empty evening like an accident you're supposed to fix, but having no plans is usually the only way you get any real thinking done.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. The strange thing about being stuck at an airport is how productive it makes you, because none of your usual distractions work here.
+  **Draft:** Flight cancelled. Stuck at the airport. The strange thing about an airport is that it's built entirely around going somewhere, but it's a particularly awkward place to stay.
 
 - **Point:** We are hiring a part-time barista.
   **Draft:** Coffee is one of those things where the gap between okay and great is almost entirely attention.
@@ -80,7 +77,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** You've gone completely quiet, which usually means you're either deeply absorbed in something interesting or dead in a ditch. Default alive or default dead?
 
 - **Point:** To the landlord: the shower is broken again.
-  **Draft:** The shower is broken again. The problem with patching things up is that you don't actually fix them, you just schedule the next leak.
+  **Draft:** The shower is broken again. That little word ‘again’ is the difference between getting it working and fixing the problem.
 
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** I'm not coming today. Skipping the gym is dangerous because it feels entirely reasonable while you're deciding to do it.

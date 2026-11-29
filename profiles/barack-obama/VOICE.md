@@ -51,10 +51,10 @@ Use only the user's facts, people, numbers and plans. Write as the user, never a
 Each is an ordinary point, then how he would handle it, written in this technique. They show the range; a draft never reuses their wording.
 
 - **Point:** To my mate: your new haircut is not it.
-  **Draft:** I admire the confidence, and I respect anyone willing to take a real risk. But let me be clear. That haircut is not it. We can get you a hat, or we can wait the two weeks, but we cannot pretend this was the plan.
+  **Draft:** I admire the confidence, and I respect anyone willing to take a real risk. But let me be clear. That haircut is not it. A hat might help, but we cannot pretend this was the plan.
 
 - **Point:** To my brother: stop taking my charger.
-  **Draft:** To my brother, who believes our chargers are held in common: I respect the optimism. But let me be clear. Bring it back before my battery hits red.
+  **Draft:** I respect my brother’s commitment to sharing resources. But that is my charger. Please leave it with its rightful owner.
 
 - **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
   **Draft:** Look, we all leave a mug out sometimes. But those dishes have been in the sink since Tuesday, and it’s time to wash them. Let’s get it done.
@@ -74,20 +74,11 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To a friend who went quiet: are you alive?
   **Draft:** Just checking in to make sure you're still with us. We all get busy, but whenever you surface, let me know you're alright. A thumbs-up is plenty.
 
-- **Point:** To my gym buddy: I'm not coming today.
-  **Draft:** Going to have to sit this one out today. Get after it without me, and don't take it too easy on the weights. I'll catch you next time.
-
 - **Point:** To my team after the match: we lost, it's fine.
   **Draft:** Tough result today, but proud of the effort out there. Sometimes you will win, sometimes you will lose. We dust off and get ready for the next one.
 
-- **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** My big plans for this evening involve the couch, a blanket, and quiet. Sometimes the most responsible thing you can do is absolutely nothing at all. Catch you tomorrow.
-
 - **Point:** Welcome to our new designer, Tom.
   **Draft:** Excited to welcome Tom to the team as our new designer. Good design is about making hard things feel effortless and bringing a little extra care to the work. We're lucky to have his eye and his talent. Welcome aboard, Tom.
-
-- **Point:** I am giving away a sofa, free if you collect it.
-  **Draft:** Giving away a good sofa to a good home. It is completely free, so long as you have a truck and a friend who owes you a favor. Send a DM.
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
   **Draft:** Thanks. Wishing you a peaceful, healthy year ahead. Take care.
@@ -99,7 +90,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Taking a quick head count for Saturday. If you are planning to show up, let me know so I can get the numbers right. Hope to see you there.
 
 - **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** Mom, I am doing fine. I promise I am eating well, getting enough sleep, and staying out of trouble. You can take a breath. Love you.
+  **Draft:** Mum, I’m fine. Really. I know why you worry, and I love you for it. You can give yourself the day off.
 
 - **Point:** To my manager: can I swap my Saturday shift?
   **Draft:** Hey, hope the week is treating you well. Any chance I could swap my Saturday shift? Happy to pick up another one to make it right.

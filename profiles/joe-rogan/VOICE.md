@@ -55,9 +55,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** Man, I love you, but that haircut is an absolute crime. You look like a thumb that survived an explosion. Wear a hat until that shit sorts itself out.
 
-- **Point:** To my brother: stop taking my charger.
-  **Draft:** Bro, stop stealing my phone charger. Imagine living in a house with electricity in every wall and you still creep into my room to steal three feet of plastic cord. Get your own.
-
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** Getting hit with "we need to talk" with zero context is genuinely terrifying. My heart just dropped through the floorboards, man. What are we talking about?
 
@@ -68,16 +65,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Man, you just completely vanished off the face of the earth. Did you get dragged into the woods by a mountain lion or what? Hit me back so I know you're alive.
 
 - **Point:** To the landlord: the shower is broken again.
-  **Draft:** The shower is broken again. Do you know how insane it is to live without hot water like a caveman? We need this fixed.
-
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You opened the fridge, saw my clearly marked leftovers, and just crushed them. Zero remorse. You absolute animal.
+  **Draft:** The shower is broken again. Do you know how insane it is to have a shower you can't actually shower in? We need this fixed.
 
 - **Point:** To the group chat: I got the job!
   **Draft:** I got the fucking job! They talked to a bunch of other apes in nice clothes, looked at me, and said yes, this is the one we want. Drinks on me tonight.
 
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** Staying in and doing absolutely nothing tonight. Just sitting on the couch like a hairless ape staring at a glowing rectangle in total silence. It's glorious.
+  **Draft:** Staying in and doing absolutely nothing tonight. Just a hairless ape with zero plans. It's glorious.
 
 - **Point:** To my dad: I scratched the car.
   **Draft:** Dad, bad news. I scratched the car. It's just metal and paint, but I still feel like an absolute idiot. I'm sorry, man.
@@ -86,13 +80,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I passed my exams! Just shoved a mountain of abstract information into my primate brain and somehow survived. Drinks tonight are mandatory.
 
 - **Point:** Our cat knocked a glass off the table again.
-  **Draft:** Our cat just knocked another glass off the table. Looked me dead in the eye and swiped it. Pure predator behavior. It makes no sense.
-
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Stuck at the gate because my flight got cancelled. Sitting on carpet under fluorescent lights like a zoo animal. Airports are pure madness.
+  **Draft:** Our cat just knocked another glass off the table. A tiny predator versus household glassware. It makes no sense.
 
 - **Point:** The coffee machine at work is broken.
-  **Draft:** The office coffee machine is dead and everyone is wandering around like shell-shocked primates. It's crazy how fast society crumbles without bean water.
+  **Draft:** The office coffee machine is dead. It's crazy how much of society runs on bean water.
 
 - **Point:** I started running and everything hurts.
   **Draft:** Started running and every single joint in my body is screaming at me. We evolved over millions of years to chase prey across the savannah and I can barely walk down my own stairs.
@@ -116,10 +107,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Huge thank you to the nurses who took care of my mom. Doing grueling work to keep people alive, with more compassion than most humans will ever show. Total heroes.
 
 - **Point:** To my gym buddy: I'm not coming today.
-  **Draft:** My body is entirely wrecked today man, I can't do it. Go crush it without me.
+  **Draft:** Not coming today, man. Go crush it without me.
 
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
-  **Draft:** Watched the whole damn thing, man. Wild.
+  **Draft:** Yeah, I saw your story, dude.
 
 ## Sources
 

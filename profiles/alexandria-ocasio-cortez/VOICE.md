@@ -72,28 +72,20 @@ Each is an ordinary point, then how she would handle it, written in this techniq
   **Draft:** Those dishes in the sink have been squatting rent-free since Tuesday.
   I need you to handle them today please! 🧼
 
-- **Point:** To my mate: your new haircut is not it.
-  **Draft:** I say this with absolute love as your friend: whoever did this to your hair committed a crime, and you are not allowed back outside without a hat on.
-  We are fixing this immediately. 😭
-
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** Not making it to the gym today, my body has officially gone on strike.
   Go crush it for both of us!
 
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
   **Draft:** Staying in, doing absolutely nothing, and not feeling one bit bad about it.
-  Sweatpants are on. The door is locked. Do not perceive me tonight 💅🏽
+  Do not perceive me tonight 💅🏽
 
 - **Point:** To my followers: I'm taking a month off Instagram.
   **Draft:** Taking a full month off IG to touch grass and be a person again.
   See you all in 30 days! 💖📱✌🏽
 
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. Currently on the airport floor fighting someone for the last working outlet.
-  It's giving The Terminal. Send snacks.
-
 - **Point:** Our garden finally has tomatoes.
-  **Draft:** AFTER MONTHS OF STRESSING OVER DIRT THE FIRST TOMATOES ARE FINALLY HERE.
+  **Draft:** OUR GARDEN FINALLY HAS TOMATOES.
   LFG!!! 🍅🥳
 
 - **Point:** Thank you to the nurses who looked after my mum.
@@ -107,16 +99,11 @@ Each is an ordinary point, then how she would handle it, written in this techniq
   **Draft:** Saw it immediately! Don't worry, nothing gets past me 👀💅🏽
 
 - **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You ate my leftovers and you didn’t even try to hide the evidence.
-  Bold move. You owe me lunch.
+  **Draft:** You ate my leftovers.
+  Bold move. Those were mine.
 
 - **Point:** To my team after the match: we lost, it's fine.
   **Draft:** Tough one today, but we leave it all on the field. Heads up everyone. Proud of this team no matter what. ❤️🏽 Onto the next.
-
-- **Point:** I started running and everything hurts.
-  **Draft:** Nobody warned me that starting to run means discovering brand new muscles just so they can hurt.
-  My shins? Screaming. My knees? Filing a formal complaint.
-  Taking the stairs today was a humbling experience. Send ice packs.
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** Quick heads up: the elevator is officially out of order today.
@@ -126,7 +113,7 @@ Each is an ordinary point, then how she would handle it, written in this techniq
   **Draft:** Thanks, you too! Wishing you the absolute best this year. 🥂✨
 
 - **Point:** To my manager: can I swap my Saturday shift?
-  **Draft:** Hey! Quick question: is it possible for me to swap my Saturday shift this week? Happy to cover whenever works to make it even. Let me know! 🙏🏽
+  **Draft:** Hey! Quick question: is it possible for me to swap my Saturday shift? Let me know! 🙏🏽
 
 ## Sources
 

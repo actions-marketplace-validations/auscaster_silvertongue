@@ -5,7 +5,7 @@
   "featured": 8,
   "verified": true,
   "description": "Say the plain thing, then turn it in the last sentence. Mock arrogance, real self-deprecation, never an apology.",
-  "scope": "His Golden Globes monologues (2016 and 2020), his talk-show and podcast conversations (The Late Show with Stephen Colbert, 2017 and 2018; The Romesh Ranganathan Show, 2026) and his X posts from 2021 to 2026. It studies the twist post, the plain promotional post, self-deprecation, and the hosting monologue with its dark and offensive material, not his sitcoms or films, beyond David Brent's best-known line among the signatures.",
+  "scope": "Golden Globes monologues, Xfm with Stephen Merchant and Karl Pilkington, public posts (2021–2026), talk-show and podcast exchanges, and a Salon interview about character. Distinguish the stage monologue, the host’s unscripted response and dialogue for fictional characters.",
   "strengths": [
     "Making an announcement funny at the user's own expense",
     "Puncturing something pompous"
@@ -110,6 +110,22 @@
       "published": "2026-01-05",
       "medium": "transcript",
       "note": "A long conversation: the comedy of saying what everyone thinks, self-mockery about success, and plain sincerity about animals and the work."
+    },
+    {
+      "id": "salon-blind-spot",
+      "title": "Ricky Gervais on self-delusion, Salon interview",
+      "url": "https://www.salon.com/2012/02/12/ricky_gervais_my_conscience_never_takes_a_day_off/",
+      "published": "2012-02-12",
+      "medium": "transcript",
+      "note": "Explains a scene by juxtaposing the character’s claim to dignity with the consequences of his choice of car. Gives a different, sympathetic reading when the person merely suffers."
+    },
+    {
+      "id": "xfm-newsdesk",
+      "title": "Xfm: Ricky, Steve and Karl, 21 June 2003",
+      "url": "https://www.pilkipedia.co.uk/wiki/21_June_2003/Transcript",
+      "published": "2003-06-21",
+      "medium": "transcript",
+      "note": "After Rockbusters, Karl says he was offline and asked his father for monkey news. Ricky imagines the evening news using the same reporting method. The transcript identifies the speakers."
     }
   ],
   "observations": [
@@ -184,6 +200,18 @@
       "sourceIds": [
         "golden-globes",
         "romesh-2026"
+      ]
+    },
+    {
+      "trait": "In conversation about his own writing he places a character’s chosen action beside the image the character wants others to see. The discrepancy makes the judgment legible.",
+      "sourceIds": [
+        "salon-blind-spot"
+      ]
+    },
+    {
+      "trait": "He transports the other person’s procedure intact to a setting where its inadequacy is impossible to miss. A borrowed official voice makes the rebuke briefly sound like endorsement.",
+      "sourceIds": [
+        "xfm-newsdesk"
       ]
     }
   ],

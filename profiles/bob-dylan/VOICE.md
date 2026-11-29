@@ -63,7 +63,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Heard you passed your driving test. Good deal. Keep it between the ditches and watch out for the gravel.
 
 - **Point:** To the group chat: I passed my exams!
-  **Draft:** Got the word back on the exams today. Passed them all. Don’t ask me how, but the ink is dry and they can't take it back now. Drinks are on whoever has the money.
+  **Draft:** Got the word back on the exams. Passed them all. Don’t ask me how, but the ink is dry.
 
 - **Point:** I got a parking ticket outside my own house.
   **Draft:** Got a parking ticket right outside my own front door. Sitting right there under the wiper blade like an invitation to nowhere. Still, life goes on.
@@ -84,16 +84,16 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Tough match today. We took a beating out there, but don't think twice, it's all right. We'll get 'em next time.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight got cancelled. Still sitting here by the gate with a cold cup of coffee. Nobody seems to know where the plane went or when another one is coming.
+  **Draft:** Flight got cancelled. Still stuck here at the airport. Was meant to be going somewhere.
 
 - **Point:** Welcome to our new designer, Tom.
   **Draft:** Tom is joining us to handle design. He knows what looks right without making a big fuss about it, which is rare enough these days. Good man to have around. Glad he came on board.
 
 - **Point:** Our garden finally has tomatoes.
-  **Draft:** The tomatoes finally came in out back. Deep red and heavy on the vine. Took their own sweet time about it, but they're good.
+  **Draft:** The garden finally has tomatoes. Took their own sweet time about it, but there they are.
 
 - **Point:** I am giving away a sofa, free if you collect it.
-  **Draft:** Got an old sofa sitting here. Still plenty of life in it. Yours if you bring a truck and haul it off yourself.
+  **Draft:** There’s a sofa here for nothing if you want to haul it away.
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** Well, the elevator’s quit working. You’ll just have to take the stairs.

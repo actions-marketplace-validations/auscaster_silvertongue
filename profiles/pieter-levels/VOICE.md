@@ -32,6 +32,8 @@ One thought per line, with a blank line between lines. Lines usually end without
 
 ## Plain
 
+The person who just shipped something is already here. In a direct reply, ask them what you want to know. A maker talking to another maker has no reason to narrate their conversation to followers.
+
 Many posts are a one-line reply, or a status line and a link.
 
 ## Occasions
@@ -68,7 +70,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** Our cat knocked a glass off the table again.
   **Draft:** 🐱 Cat just pushed another glass off the table
   
-  Looked right at me and did it anyway
+  Same cat, same gravity
   
   Zero remorse pure chaos engineer testing production in real time 😭
 
@@ -82,14 +84,9 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** Please stop parking in the delivery bay.
   **Draft:** 🚚 Stop parking in the delivery bay
   
-  Delivery drivers literally can not drop stuff off and they end up circling the block
+  It's for deliveries, not your car
   
   Park in normal spots please!
-
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** ✈️ Flight got cancelled so I am stuck on the floor at the airport
-  
-  Guess it's time to open my laptop and just ship something lol
 
 - **Point:** Congratulations to Priya on her promotion.
   **Draft:** Big congrats to Priya on the promotion!
@@ -105,19 +102,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   
   What is the play here, do I leave a polite note or buy earplugs haha
 
-- **Point:** Welcome to our new designer, Tom.
-  **Draft:** 🎨 Welcome Tom who is joining us as designer
-  
-  My Figma skills are literally just drawing grey rectangles and hoping for the best haha
-  
-  Super excited to have him fix everything I made ugly!
-
 - **Point:** My kid lost their first tooth.
-  **Draft:** 🦷 Kid lost their first tooth today
+  **Draft:** 🦷 Kid lost their first tooth
   
-  Tied dental floss to a door handle and slammed it like it's 1995
-  
-  But it works
+  First one out, huge milestone for such a tiny thing
 
 - **Point:** I am giving away a sofa, free if you collect it.
   **Draft:** 🛋️ Giving away my sofa for 100% free
@@ -134,9 +122,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   Feedback welcome!
 
 - **Point:** Someone keeps taking my stapler.
-  **Draft:** Someone stole my stapler again so I duct taped an AirTag to it
-  
-  I know, it looks terrible!
+  **Draft:** someone keeps taking my stapler. spending more time tracking this thing than stapling
 
 - **Point:** I deleted the social media apps from my phone for a month.
   **Draft:** 📱 Deleted all social media apps from my phone for a month
@@ -155,7 +141,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** I am moving house this weekend and need help carrying boxes.
   **Draft:** 📦 Moving this weekend and need people to help carry boxes
   
-  Free pizza and beer, promise it's just heavy lifting and no bullshit!
+  Not glamorous, just heavy lifting!
   
   DM me if you're around
 
@@ -164,19 +150,8 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   
   Parked right by my front door and city bureaucracy still finds a way to bill you for existing 😂
 
-- **Point:** Our garden finally has tomatoes.
-  **Draft:** 🍅 Finally grew actual tomatoes in the garden
-  
-  Spent months watering plants and stressing over sunlight just to get what the supermarket sells for almost nothing
-  
-  Still way more rewarding than staring at screens all day
-
 - **Point:** The plumber did not show up.
-  **Draft:** 🔧 Plumber just completely ghosted
-  
-  Sitting at home waiting all morning for someone who just doesn't show up
-  
-  Ultimate monopoly business
+  **Draft:** plumber didn't show up. apparently the hardest part of plumbing is shipping the plumber
 
 - **Point:** I am taking a week off to do nothing.
   **Draft:** 🏖️ Taking a whole week off to do absolutely nothing

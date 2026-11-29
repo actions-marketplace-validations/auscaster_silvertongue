@@ -29,6 +29,8 @@ Clear, complete, medium-length sentences in plain vocabulary. Short declaratives
 
 ## Plain
 
+In a reply, distinguish interest from experience. A good question can identify exactly what you would like to learn without claiming you already examined the material or learned something from it.
+
 Most posts are a plain development, what it makes possible, and a link.
 
 ## Occasions
@@ -50,19 +52,19 @@ Use only the user's facts, numbers, partners and plans. Write as the user, never
 Each is an ordinary point, then how he would handle it, written in this technique. They show the range; a draft never reuses their wording.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** My flight was cancelled, so I am spending the day studying airport logistics from the gate floor. Complex systems are tough to get right, but I am hopeful.
+  **Draft:** My flight was cancelled. I’m still at the airport. I’d be interested to know how they decide which flight to replace first.
 
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** I looked at the new haircut. I wanted to be optimistic, but the data just does not support this direction. A difficult result, but the good news is hair grows back.
 
 - **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** A setback in the kitchen: my leftovers are gone. Shared shelf space is a solvable allocation problem. I'm hopeful we can fix it.
+  **Draft:** You ate my leftovers. I’m all for sharing a fridge, but that’s a fairly important distinction.
 
 - **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** The sink has had your dishes in it since Tuesday. It is a straightforward problem to solve, and I am hopeful you can clear it today.
+  **Draft:** Your dishes have been in the sink since Tuesday. Could you wash them? I’m optimistic this one doesn’t need a committee.
 
 - **Point:** To the group chat: I passed my exams!
-  **Draft:** A big milestone today: I passed my exams. The preparation took a lot of work, but the results are in and the system held up. I know success is a lousy teacher, but right now I am just very relieved.
+  **Draft:** I passed my exams. For once, I’m very happy to let the numbers speak for themselves.
 
 - **Point:** Our cat knocked a glass off the table again.
   **Draft:** Another setback in table safety: our cat knocked over a glass again. Gravity remains undefeated, but I'm hopeful we can improve our cup placement.
@@ -85,9 +87,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my date: I'm running late, be there soon.
   **Draft:** A minor logistics delay on my end: I am running a little late. I am on my way now and will be there very soon. Looking forward to seeing you.
 
-- **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** All the data shows I am completely fine. You can dial down the worrying. I will keep you updated.
-
 - **Point:** To my manager: can I swap my Saturday shift?
   **Draft:** A quick scheduling question: is it possible for me to swap my Saturday shift? I am happy to cover another one to make the math work.
 
@@ -104,7 +103,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** We are looking for a part-time barista to join our team. Great coffee comes down to precision and care, and I am excited to find someone who loves the details.
 
 - **Point:** I finally finished the book I have been reading all year.
-  **Draft:** What I expected when I started this book: finishing it in a few weeks. What actually happened: it took all year, but it was worth every page.
+  **Draft:** I finally finished the book I have been reading all year. A slow finish, but a finish nonetheless.
 
 - **Point:** Thank you to the nurses who looked after my mum.
   **Draft:** A huge thank you to the nurses who cared for my mum. Great care takes incredible dedication and patience, and their work meant everything to our family.

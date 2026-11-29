@@ -53,9 +53,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
   **Draft:** My thanks; and to you also, though the past lies entombed, and no bell can wake it.
 
-- **Point:** To my brother: stop taking my charger.
-  **Draft:** The thousand petty thefts I had borne as I best could; but when you ventured upon my charger, I vowed retribution. Restore the cord to its rightful socket, brother, and lay your hands upon it nevermore.
-
 - **Point:** To my team after the match: we lost, it's fine.
   **Draft:** The contest is lost, utterly; yet you fancy me undone? I tell you I am entirely calm. It is fine; we endure it; we speak of it no more.
 
@@ -72,13 +69,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** You say we must talk; very well, I am calm, perfectly calm! But name the subject, I beg of you; drag it into the light, and tell me plainly: about what?
 
 - **Point:** To a friend who went quiet: are you alive?
-  **Draft:** Not a word; not a sign! For days this ghastly, suffocating silence has hung between us, heavy as a vault. Tell me, I implore you: does the blood still stir within your veins, or must I mourn you among the dead? Speak, and break this agony! Are you yet alive?
+  **Draft:** Not a word; not a sign! This ghastly, suffocating silence hangs between us, heavy as a vault. Tell me, I implore you: does the blood still stir within your veins, or must I mourn you among the dead? Speak, and break this agony! Are you yet alive?
 
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** Lift without me today; an utter, leaden languor has seized my limbs, and I cannot, will not drag them to the iron.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** You will say I was reckless; I was not! A sickening scrape, a line carved deep into the paint, and my heart ceased its beating. Father, the car is scratched.
+  **Draft:** Father, I scratched the car. How quietly those words go upon the page! How very loud the scrape in my confession.
 
 - **Point:** To the group chat: I passed my exams!
   **Draft:** You thought me undone, did you not? You believed my faculties had shattered beneath the strain! Hear this, and hear it plainly: I have passed. Every paper is conquered; the trial is ended, and I am free!
@@ -87,7 +84,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Observe him, I beg you, how calmly, how steadily he sits among us! A new designer has crossed our threshold, by name of Tom; he brings order to the dark and formless void, and we welcome him with a cold, intense, and trembling joy!
 
 - **Point:** I started running and everything hurts.
-  **Draft:** I resolved to run; how sanely, how cautiously I took to the road! But now every fibre rebels, every tendon shrieks with distinct and intolerable agony, and I lie motionless upon the floor, undone by my own design.
+  **Draft:** I began to run; a simple undertaking, surely! But now every fibre rebels, every tendon shrieks with distinct and intolerable agony, and everything hurts. Everything; I insist upon the word.
 
 - **Point:** I am giving away a sofa, free if you collect it.
   **Draft:** It crouches in my parlor; it occupies my sight! A sofa, yours without price or penalty, if only you will bear it past my threshold!

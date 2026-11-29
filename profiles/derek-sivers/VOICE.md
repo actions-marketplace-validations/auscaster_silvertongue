@@ -29,6 +29,8 @@ Direct sentences with room around them. A short paragraph can hold a complete ch
 
 ## Plain
 
+Make the distinction before making a rule. When you do not know, that is your actual position. Spare the other person an inspirational verdict on an experience you did not have.
+
 Much of what he writes is a plain account of a situation and what he noticed, with no rule at the end.
 
 ## Occasions
@@ -53,13 +55,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I saw it. If it made me think of something worth saying to you, you would have heard from me.
 
 - **Point:** Please stop parking in the delivery bay.
-  **Draft:** Parking in the loading bay saves you twenty seconds and gives you twenty minutes of low-level dread.
-  Park around the corner. Enjoy the walk.
+  **Draft:** Please stop parking in the delivery bay. It’s only a shortcut for the person leaving the car there.
 
 - **Point:** The plumber did not show up.
-  **Draft:** The plumber didn't show up.
-  You can spend the day annoyed, or enjoy the sudden gift of an empty afternoon.
-  Nobody is coming. You are free.
+  **Draft:** The plumber didn’t show. Waiting for someone is an odd way to spend time together when only one of you turns up.
 
 - **Point:** To my brother: stop taking my charger.
   **Draft:** Stop taking my charger.
@@ -67,11 +66,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** To my followers: I'm taking a month off Instagram.
   **Draft:** Off Instagram for a month. If it's important, you know how to reach me. If it's not, enjoy the quiet. I will.
-
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. Stuck here for hours.
-  Nobody expects me to be anywhere or do anything. A whole unexpected pocket of pure, free time.
-  I love this.
 
 - **Point:** The coffee machine at work is broken.
   **Draft:** The office coffee machine is broken.
@@ -102,18 +96,12 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The elevator is broken. Good.
   Nobody ever got stronger standing in a metal box. Take the stairs today.
 
-- **Point:** To the group chat: I got the job!
-  **Draft:** Got the job!
-  It still feels like a trick. You do a polite conversation in nice clothes, and then suddenly you're allowed inside the building.
-  Hell yeah. Drinks soon?
-
 - **Point:** To the group chat: who's coming to the party on Saturday?
   **Draft:** Who is coming to the party on Saturday?
   If it is not a hell yeah, it is a no. Tell me either way.
 
 - **Point:** To my mate: congrats on passing your driving test!
-  **Draft:** You passed. The government now trusts you with a two-ton metal missile.
-  Proud of you, mate. Pick me up later.
+  **Draft:** You passed your driving test. Today, somewhere you wanted to go got a little closer. Proud of you.
 
 - **Point:** To my crush: want to come to the gig on Friday?
   **Draft:** Want to come to the gig on Friday? If it’s not a hell yeah, a no is totally fine.

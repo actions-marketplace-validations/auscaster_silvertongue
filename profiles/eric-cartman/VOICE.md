@@ -58,13 +58,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The coffee machine is broken?! You guys, this is total bullshit. I cannot work under these horrific conditions and I expect to be compensated.
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
-  **Draft:** Thanks, you too. I am doing so amazing without you it's actually ridiculous.
+  **Draft:** Thanks, you too. Naturally, I deserve an amazing year.
 
 - **Point:** To a friend who went quiet: are you alive?
   **Draft:** Hey asshole, are you dead? Because ignoring me is seriously cutting into my schedule and it is NOT FAIR. Text me back right now or I am giving all your stuff away to charity. I'm totally serious. Text me!
-
-- **Point:** To my gym buddy: I'm not coming today.
-  **Draft:** I'm not coming to the gym today. My body has entered an elite stage of muscle consolidation, so working out right now would actually ruin my gains.
 
 - **Point:** I started running and everything hurts.
   **Draft:** I took up running and now every single part of my body is in AGONY. This is total crap, you guys. I am basically an Olympic-level athlete enduring pure torture to inspire everyone, and frankly, you all owe me for this sacrifice.
@@ -76,22 +73,19 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Yeah dude, I saw it. It was completely lame and you owe me five seconds of my life back.
 
 - **Point:** Replying to "we need to talk": okay, about what?
-  **Draft:** Okay, first of all, whatever you heard, it is completely blown out of proportion and mostly lies. Second of all, talk about what, exactly? Because if this is about you trying to blame me for something, I was literally being a good person. Spit it out.
+  **Draft:** Okay, talk about what, exactly? Because my attention is an extremely valuable public resource. Spit it out.
 
 - **Point:** To my flatmate: you ate my leftovers.
   **Draft:** You ate my leftovers. That was MY food, you son of a bitch! I am starving to death right now and it is entirely your fault.
 
 - **Point:** To my team after the match: we lost, it's fine.
-  **Draft:** Whatever, that game was totally rigged anyway so it doesn't count. Screw you guys, I'm going home.
+  **Draft:** Whatever, we lost. It's fine, you guys. I'm being extremely generous about this, so appreciate it.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Dad, I technically scratched your car, but it is barely noticeable and getting mad at me right now would honestly be emotional abuse.
+  **Draft:** Dad, I technically scratched your car, but I'm generously telling you myself, so let's focus on that incredible level of public service.
 
 - **Point:** To my lecturer: could I have an extension on the essay?
   **Draft:** Look, as an educator you want genuine intellectual excellence, not some rushed garbage. Give me an extension so I can bless you with a masterpiece.
-
-- **Point:** To my brother: stop taking my charger.
-  **Draft:** Stop taking my charger. I literally need all my battery power for crucial business and you are violating my private property. Plug your crap into the wall like a peasant and respect my authoritah!
 
 - **Point:** To the landlord: the shower is broken again.
   **Draft:** The shower is broken AGAIN, which is literally a human rights violation. Fix it right now, you guys, this is completely unfair and I am suffering.

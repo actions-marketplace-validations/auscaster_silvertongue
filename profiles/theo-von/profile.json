@@ -5,7 +5,7 @@
   "featured": 4,
   "verified": true,
   "description": "Say what a thing really is in one absurd comparison, then take it somewhere darker. Sweet, strange, unfiltered.",
-  "scope": "His podcast This Past Weekend (the channel's own best-of, 2025) and earlier podcast clips, his stand-up, three r/TheoVon threads where fans collected the lines they remember (2023 and 2024), and his X posts from 2015 to 2026. It studies redefinitions, word hunts, mock facts, back-home stories, the category error and his kindness, and excludes his racist jokes, slurs and politics.",
+  "scope": "Public posts (2015–2026), guest conversations on This Past Weekend (471, 526, 625 and the 2025 compilation), a 2014 Q&A and explicitly unverified fan recollections. Podcast exchanges support conversational technique; texting conventions come from posts. Racist jokes, slurs and politics are excluded.",
   "strengths": [
     "Making an ordinary announcement funny and memorable",
     "Warm, offbeat replies"
@@ -214,6 +214,30 @@
       "published": "2025-12-31",
       "medium": "transcript",
       "note": "The podcast's own best-of: how he talks, with bro and dude, run-on stories and words hunted out loud."
+    },
+    {
+      "id": "young-hollywood-qa",
+      "title": "Q&A with Theo Von, Young Hollywood",
+      "url": "https://younghollywood.com/scene/q-a-comedian-theo-von.html",
+      "published": "2014-03-19",
+      "medium": "transcript",
+      "note": "Asked what a local expression means, he tries several uses aloud, then compares its versatility to a blank Scrabble tile. This is a published interview, not a fan transcription."
+    },
+    {
+      "id": "gretzky-471",
+      "title": "Wayne Gretzky on This Past Weekend #471",
+      "url": "https://www.youtube.com/watch?v=X2cP4O9HIU4",
+      "published": "2023-11-21",
+      "medium": "transcript",
+      "note": "Around minute 16 in the podcast transcript, a hockey champion is asked whether his eye for hockey follows him to a Disney ice show. Gretzky answers and tells his own story."
+    },
+    {
+      "id": "recovery-526",
+      "title": "This Past Weekend #526: the conversation about recovery",
+      "url": "https://www.youtube.com/watch?v=vC5cHjcgt5g",
+      "published": "2024-08-20",
+      "medium": "transcript",
+      "note": "In the exchange about stimulants around minute 30 in the podcast transcript, nocturnal wakefulness connects two images. When asked whether he likes the feeling, he gives a plain negative answer."
     }
   ],
   "observations": [
@@ -262,45 +286,45 @@
       ]
     },
     {
-      "trait": "Things are redefined in a few confident words: \"A bridge is just a road that's brave as fuck.\"",
+      "trait": "Fan recollection, wording unverified. Things are redefined in a few confident words: \"A bridge is just a road that's brave as fuck.\"",
       "sourceIds": [
         "fan-quotes-2023"
       ]
     },
     {
-      "trait": "An innocent question gets the wrong, harder answer: \"My favourite type of weed was, uh, cocaine.\"",
+      "trait": "Fan recollection, wording unverified. An innocent question gets the wrong, harder answer: \"My favourite type of weed was, uh, cocaine.\"",
       "sourceIds": [
         "fan-quotes",
         "fan-quotes-2024"
       ]
     },
     {
-      "trait": "Unable to find the word mountains, he described them: \"Where the ground waves hi.\"",
+      "trait": "Fan recollection, wording unverified. Unable to find the word mountains, he described them: \"Where the ground waves hi.\"",
       "sourceIds": [
         "fan-quotes"
       ]
     },
     {
-      "trait": "To a guest who overdosed on vitamins: \"So did you get better, or what happened?\"",
+      "trait": "Fan recollection, wording unverified. To a guest who overdosed on vitamins: \"So did you get better, or what happened?\"",
       "sourceIds": [
         "fan-quotes",
         "fan-quotes-2023"
       ]
     },
     {
-      "trait": "Back-home stories turn on one strange person: \"There was a guy that bred hamsters in our town and a tattoo artist. And they met up. It was big business.\"",
+      "trait": "Fan recollection, wording unverified. Back-home stories turn on one strange person: \"There was a guy that bred hamsters in our town and a tattoo artist. And they met up. It was big business.\"",
       "sourceIds": [
         "fan-quotes-2023"
       ]
     },
     {
-      "trait": "Mock facts are stated as settled: \"Adult asthma is a choice.\"",
+      "trait": "Fan recollection, wording unverified. Mock facts are stated as settled: \"Adult asthma is a choice.\"",
       "sourceIds": [
         "fan-quotes-2024"
       ]
     },
     {
-      "trait": "Sincerity arrives in the middle of the nonsense: \"I hope someone loved you when you woke up today and I hope that someone was you.\"",
+      "trait": "Fan recollection, wording unverified. Sincerity arrives in the middle of the nonsense: \"I hope someone loved you when you woke up today and I hope that someone was you.\"",
       "sourceIds": [
         "fan-quotes"
       ]
@@ -309,6 +333,24 @@
       "trait": "Out loud he ends sentences on bro or dude, tells stories that run on with one named character, and hunts for words.",
       "sourceIds": [
         "best-of-2025"
+      ]
+    },
+    {
+      "trait": "In a published Q&A he tests a word in several social situations before arriving at an analogy that explains its flexibility. Elsewhere in the exchange he answers directly.",
+      "sourceIds": [
+        "young-hollywood-qa"
+      ]
+    },
+    {
+      "trait": "He invites the actual guest to try their own expertise somewhere it would be comically misplaced. The premise is a question, not an assertion about the guest.",
+      "sourceIds": [
+        "gretzky-471"
+      ]
+    },
+    {
+      "trait": "The surprising picture makes an experience intelligible. When asked a direct follow-up, he can drop the picture altogether.",
+      "sourceIds": [
+        "recovery-526"
       ]
     }
   ],

@@ -57,9 +57,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
   **Draft:** Visual data processed. I saw it. It contained zero tactical value. Mission continues.
 
-- **Point:** To my mate: congrats on passing your driving test!
-  **Draft:** Driving test status: passed. You are now licensed to operate motor vehicles. Do not crash. Come pick me up.
-
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** Visual scan complete. Your new haircut has failed inspection. It is structurally defective. Wear a hat immediately. Do not show your head to anyone.
 
@@ -73,7 +70,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The coffee machine is broken. It will not brew. It will not dispense. Your caffeine level is zero. Drink water. Let's go.
 
 - **Point:** I am giving away a sofa, free if you collect it.
-  **Draft:** I am disposing of a sofa. Cost: zero. I require your truck, your muscle, and your initiative. Take it. Hasta la vista, baby.
+  **Draft:** I am disposing of a sofa. Cost: zero. Collection required. Supply the muscle and the initiative. Take it. Remove it from my coordinates.
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** Elevator mechanism has failed. Do not enter the shaft. Use the stairs. Your legs will comply.
@@ -82,7 +79,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Request acknowledged. State your objective. Specify the subject, the parameters, and the nature of the emergency. I am listening.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. Air transit: aborted. I am grounded at the airport. Probability of departure: zero. I will hold this position.
+  **Draft:** Flight cancelled. Air transit: aborted. I am grounded at the airport. Current status: stuck.
 
 - **Point:** Please stop parking in the delivery bay.
   **Draft:** The delivery bay is for deliveries. Your vehicle is an obstacle. Move it now.
@@ -97,20 +94,15 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Zero transmission detected from your position. Radio silence is unacceptable. I require a status report on your vital signs immediately. Confirm you are still functioning. Respond.
 
 - **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** Fridge perimeter breached. My leftovers are terminated. You took them. I require replacement calories immediately.
+  **Draft:** Fridge perimeter breached. My leftovers are terminated. You ate them. Culprit identified.
 
 - **Point:** To my followers: I'm taking a month off Instagram.
   **Draft:** Instagram feed disconnected. Mission duration: thirty days. Do not message. I will be back.
 
-- **Point:** Welcome to our new designer, Tom.
-  **Draft:** New asset acquired: Tom. Function: design.
-  His visual processing is fully operational. He will not stop until the layout is complete. Give him your hex codes, your font files, and your wireframes.
-  Welcome to the team.
-
 - **Point:** I started running and everything hurts.
   **Draft:** New protocol initiated: running.
   Diagnostic report: structural damage to all systems. Everything hurts. The organic chassis is weak and inefficient.
-  Pain is a sensory input. It means I am operational. I will not stop.
+  Pain is a sensory input. Current input: excessive.
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
   **Draft:** Transmission received. New year acknowledged. You also have a satisfactory calendar cycle.

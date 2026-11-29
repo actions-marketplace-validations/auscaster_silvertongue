@@ -56,9 +56,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** Your new haircut is a tactical failure. It severely compromises your cranial silhouette and exposes your jugular to rear ambush. You look weak. Demand a refund immediately.
 
-- **Point:** To my date: I'm running late, be there soon.
-  **Draft:** Arrival delayed due to unforeseen transit variables. Maintain your position inside the perimeter. Reject any rival suitors and do not touch the complimentary bread. I am approaching rapidly.
-
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** State the subject immediately. "We need to talk" is an ambiguous operational hazard. Provide an agenda, the threat level, and the required duration. I do not attend unscheduled ambushes. What is this regarding?
 
@@ -66,7 +63,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** We lost. Do not search for a silver lining. Not everything is a lesson. Sometimes you just fail.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. Civilians weep. I have already secured a defensible terminal corner with clear sightlines and an operational outlet.
+  **Draft:** Flight cancelled. I am stuck at the airport. A terminal is a poor habitat for a functioning employee.
 
 - **Point:** The coffee machine at work is broken.
   **Draft:** The coffee machine is offline. Do not attempt repairs. You do not possess the clearance or the hand-eye coordination. Hydrate with tap water.
@@ -78,7 +75,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The garden has yielded tomatoes. Agriculture is not a hobby. It is a biological contract. The soil submitted. We harvest.
 
 - **Point:** The plumber did not show up.
-  **Draft:** The plumber failed to arrive. Unacceptable breach of contract. A real man does not pay another man to inspect his pipes. I have located the main shutoff valve and a pipe wrench. Stand back.
+  **Draft:** The plumber failed to arrive. Unacceptable. A scheduled arrival is not an abstract philosophical concept.
 
 - **Point:** I am giving away a sofa, free if you collect it.
   **Draft:** Sofa available. Cost: zero dollars. You provide the labor and transport vehicle. If you cannot lift eighty pounds unassisted, do not contact me.
@@ -88,9 +85,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** To my lecturer: could I have an extension on the essay?
   **Draft:** Formal request for an essay deadline extension. A superior submission requires tactical delay. Weak students make excuses. I offer superior execution.
-
-- **Point:** To the group chat: who's coming to the party on Saturday?
-  **Draft:** Mandatory roll call for Saturday's gathering. State your attendance immediately so rations and perimeter defenses can be finalized.
 
 - **Point:** To my brother: stop taking my charger.
   **Draft:** Cease unauthorized removal of my phone charger immediately. It is private property, not municipal infrastructure. Buy your own cable or accept zero battery percentage like a man.
@@ -112,9 +106,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** Gym session aborted. Proceed alone. Do not compromise your form in my absence. Weakness is an infection.
-
-- **Point:** To the group chat: I passed my exams!
-  **Draft:** Academic evaluations are finalized. I passed. Obviously. Preparation was ruthless and total. The testing board has verified my cognitive superiority on paper. Do not send celebratory emojis. Return to your duties.
 
 ## Sources
 

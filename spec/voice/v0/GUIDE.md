@@ -11,24 +11,20 @@ People recognise a writer by the decisions behind the writing: what they notice,
 of it, and how they turn it into a line. Catchphrases, pet words and emoji are the smallest part
 of a voice, and the part a caricature copies.
 
-A voice is an engine: given any message, it finds the angle that person would take and turns it
-into a line that is funny or sharp on first read. Jimmy Carr states the plain thing, then turns
-one word so the whole line goes dark. Theo Von explains what something really is with an image
-no one else would reach for. Gordon Ramsay turns a failure into one vivid food image. Those
-mechanisms work on anything, which is why their drafts land on a text to an ex as well as on an
-office notice.
+Study what changes from one occasion to another. A roast comic can humiliate a heckler and give a sincere answer to an interviewer. A third-person account of the heckler does not show how the comic writes to a friend. Compare the timing, attention and wording the sources actually support. Mark applications to a new medium as editorial interpretations.
 
-The test of a voice: give it a reply to an ex's "u up?", a message asking mum for money, and a
-text calling in sick. If each draft is funny, different from the others, and unmistakably theirs
-without leaning on a catchphrase, the voice works. If each is a plain message with their
-catchphrase on the end, it does not.
+Test different relationships on unfamiliar material. Read a confrontation, an invitation and an ordinary request alongside a strong name-only draft. Ask which response a person would send, which detail gives the voice away, and whether the sender could know everything the draft asserts.
 
-## The writer uses everything you write
+Try the study without the person's name. Give two anonymous studies the same
+new request and compare the resulting choices with writing held out from both.
+Look for the detail each person attends to, how they treat the recipient, the
+decision they make, and their wording. Check facts and commitments separately.
+An author recognising their own reply is stronger evidence than a model picking
+a name. Give an ordinary or unfamiliar writer the same test.
 
-The writer takes a profile literally, so every line of it changes drafts:
+## What the writer learns from the study
 
-- **A habit listed without a rate becomes a reflex.** Say how often it shows and when: "about one
-  post in ten", "only when promoting".
+- **Give a habit a setting.** Describe where it appears, what brings it out and when it disappears. Use frequencies only when the sample supports a count.
 - **A catchphrase becomes an ending.** Unless its situation is narrow, the writer finds a way to
   land it on every draft.
 - **A situation gets stretched to fit.** A line for "leaving something behind" lands on a breakup,
@@ -40,11 +36,8 @@ The writer takes a profile literally, so every line of it changes drafts:
 - **A world becomes vocabulary.** A chef's kitchen, a rapper's studio or a boardroom is a source
   of images. Pasted onto every message as jargon, it reads as caricature: a text to mum is not a
   dish sent to the pass.
-- **The examples outweigh everything else.** The writer copies their shape: how they open, where
-  the joke sits, how they end. A pet phrase in three examples turns up in most drafts.
-- **Plain examples make plain drafts.** The writer already knows a famous voice well. A pool of
-  polite, plain drafts teaches it to hold that back, and then a prompt with only their name writes
-  the better draft. The profile has to add to what the writer knows, never water it down.
+- **Check what the examples teach together.** Read several draws beside the instructions. Repeated structure can teach a habit that the source material never showed.
+- **Test the contribution of the examples.** Hold the brief, model and delivery controls fixed. Compare drafts with and without the illustrations. Retain the failures as well as the wins.
 
 ## Study first
 
@@ -53,7 +46,8 @@ The writer takes a profile literally, so every line of it changes drafts:
   handful of posts never makes a voice.
 - Read their ordinary writing in the medium too. Their plain register is what makes a draft
   believable between the moves.
-- Take every real line from the source itself. Many quotes passed around online were never said.
+- Bind an attributed line to a source where the speaker can be identified. Record the occasion, the other person's words or action when relevant, and how the response changes the exchange. Edited transcripts support wording more strongly than exact pauses, spelling or emoji. Fan recollections belong in the research notes with their uncertainty explicit.
+- Contrast uses of the voice across media. Separate a prepared performance, a spontaneous reply, an interview about craft and an authored post. Explain which habit transfers to the intended channel and where the available evidence ends. In a community study distinguish people using a register from people reporting on or mocking its vocabulary.
 - Keep what you capture to yourself: a profile links its sources and quotes only short lines.
 
 ## Each section
@@ -69,13 +63,11 @@ Each move is a mechanism: how it works, what material sets it off, and roughly h
 use it. Write "turns one word dark when an ordinary line has a darker reading", never "ends with a
 dark twist". A move that is a word or a phrase is a tic, not a move.
 
-- Every move must be able to make a fresh line out of any message. If it only works on its
-  owner's favourite subjects, the drafts fall back on the catchphrase.
-- Give at least five moves that make different shapes: a story, a question, an order, a ranking,
+- Describe which situations actually call for each move. A technique observed in a prepared monologue may be inappropriate in a private reply.
+- Study different shapes the sources actually show: a story, a question, an order, a ranking,
   one detail blown up, an insult built from an image. A lens with one note gives the same draft on
   every Try again, reworded.
-- Show each move with one real line of theirs, as the format describes. The line shows the move's
-  shape; a draft makes a new one.
+- When primary wording is available, a short line can illustrate a move. A short excerpt whose exact cadence matters can also go under the optional Passages heading, attributed in Sources. Otherwise describe the observed behaviour and its source without manufacturing dialogue.
 
 ### Texture
 
@@ -86,8 +78,7 @@ belong here, never in Signatures.
 ### Plain
 
 How their ordinary sentences sound between the moves: register, length, casing, how they open
-and sign off. It describes their voice, never permission for a draft with no angle: every draft
-still finds what they would make of the message.
+and sign off. Show how the person handles an ordinary exchange. A direct answer can be a distinctive use of the voice.
 
 ### Occasions
 
@@ -108,14 +99,16 @@ message plainly is its situation.
 
 ### Examples
 
+For examples with more than one plausible reading, an optional Notice can identify what the speaker picked up and how they responded to this particular person. Ground that reading in the point and draft. A practical exchange may need no note.
+
 The strongest lever in the profile. About twenty, each an everyday point and how they would
 handle it, and each a banger on its own.
 
 - **Points are the messages people send:** a reply to an ex, a group chat, a text to mum or a
   boss, a mate who owes money, good news, bad news, a notice. Office notices alone teach a voice
   to write office notices.
-- **Every draft finds an angle and a real joke** with one of their moves, a different move from
-  the drafts around it.
+- **Match the relationship and stakes.** Include a reply where the exact choice of words does all the work. Include a hard confrontation when the evidence supports that side of the voice. A requested roast should bite. A logistics message can just get the decision made.
+- Label original illustrations as such. Keep studied language traceable to its source and identify the speaker and setting. A successful generated draft is a candidate illustration, never additional evidence about how the person actually wrote.
 - **A quarter of the pool at most lands a signature**, one at most to a draft, only where the
   point plainly is its situation. The rest are carried by the lens, the moves and the way they
   speak.
@@ -130,7 +123,7 @@ handle it, and each a banger on its own.
 Write candidates with the writer on varied messages, as first drafts and as one person's run of
 Try agains. Score them as the bar scores bangers, drop any that invent a fact or lose the point,
 keep the best that keep the rules above, and read every one before it goes in. A voice whose
-best candidates are all lukewarm needs its moves rewritten, not a better pick.
+best candidates are all lukewarm needs another look at the sources, their interpretation and what the writer received.
 
 ### The example
 
@@ -197,7 +190,7 @@ A correction has to pass the bar and also beat the voice as it stands on at leas
 first drafts. A change to how drafts are written has to leave every voice passing.
 
 Drafts vary from run to run, so a small change is believed only when it holds across all three
-Try-again sets and a second run. When a voice fails, the profile is fixed, never the writer.
+Try-again sets and a second run. Trace a failure to the sources, the profile, the examples supplied, or the shared writer. Compare one change at a time.
 
 ## Voices in other languages
 

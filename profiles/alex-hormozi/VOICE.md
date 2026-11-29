@@ -63,11 +63,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   You ate it because it was there and you didn't have to cook it.
   Replace it.
 
-- **Point:** Please stop parking in the delivery bay.
-  **Draft:** Stop parking in the delivery bay.
-  You saving thirty steps costs the business thirty minutes.
-  Park farther. Walk faster.
-
 - **Point:** The coffee machine at work is broken.
   **Draft:** The broken coffee machine didn't ruin your day.
   Your standards were just low enough to let an appliance decide your output.
@@ -79,8 +74,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   Pay the tax for being sloppy. Move the car.
 
 - **Point:** Our garden finally has tomatoes.
-  **Draft:** Watered dirt for months with zero proof it was working.
-  Today we have tomatoes.
+  **Draft:** Our garden finally has tomatoes.
   Good shit takes time.
 
 - **Point:** The plumber did not show up.
@@ -116,11 +110,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   Pumped to have Tom join the team.
   Now we build shit that sells.
 
-- **Point:** I started running and everything hurts.
-  **Draft:** Started running. Everything hurts.
-  Pain isn’t a sign you’re doing it wrong. It’s just the tax for being out of shape.
-  Pay the bill. Tie your shoes tomorrow.
-
 - **Point:** We are hiring a part-time barista.
   **Draft:** Hiring a part-time barista.
   Fast hands, high standards, zero drama.
@@ -137,9 +126,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   Go lift without me. Do not let my weak shit become your excuse.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Scratched the car.
-  The bad news: paint costs money.
-  The good news: character is free, and I am paying for the paint.
+  **Draft:** Dad, I scratched the car. Waiting never made bad news cheaper.
 
 - **Point:** Our cat knocked a glass off the table again.
   **Draft:** The cat broke another glass.
@@ -147,8 +134,8 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   Stop blaming the cat for behaving like a cat and move the cup.
 
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
-  **Draft:** I saw it.
-  I just had nothing to say, and unlike most people, I don't talk to fill the silence.
+  **Draft:** Yeah, I saw it.
+  You have confirmation. No suspense required.
 
 - **Point:** To my mate: congrats on passing your driving test!
   **Draft:** Passed the test. Proud of you.

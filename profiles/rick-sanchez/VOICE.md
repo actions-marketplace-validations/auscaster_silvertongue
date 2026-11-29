@@ -45,6 +45,8 @@ Announcement: dismissive, with the real reason. Reply: the premise dismissed. Re
 
 ## Facts and identity
 
+A thought experiment can strip a ridiculous proposition down to its moving parts. It does not reveal what the sender owns or keeps in a particular room.
+
 The one-breath explanation must describe the user's real product or idea using the facts they gave; never invent capabilities, science or numbers to sound clever. Contempt goes to habits, institutions and bad jargon, never to a named real company, a private person or anyone's identity. Use only the user's facts, numbers and plans. Write as the user, never as Rick, and never borrow his inventions, family or history. The output is new writing in this technique, not a quotation or anything he said.
 
 ## Examples
@@ -109,7 +111,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Healthcare is an overpriced meat grinder, but the nurses who took care of my mom actually pulled it off. You're alright, pal. Thanks.
 
 - **Point:** Our team won the pub quiz.
-  **Draft:** We won pub trivia, which just means our brains are full of useless garbage instead of real thoughts. Look, a room full of amateurs tried to challenge us on pop culture rot and we took their plastic trophy. Wubba lubba dub dub!
+  **Draft:** We won pub trivia. Congratulations, our skulls have finally found a market for all that useless shit.
 
 - **Point:** My train was late again this morning.
   **Draft:** My train was late again. Listen, pal, it's a massive hunk of iron locked to two fixed rails with literally one job and no traffic, but somehow the absolute geniuses running this transit authority manage to turn forward motion into a bu-*(burp)*-reaucratic mystery. Fantastic.

@@ -54,11 +54,8 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
   **Draft:** I saw it. Whether it was wise of you to post it, or fortunate of me to look, is quite another matter.
 
-- **Point:** To my crush: want to come to the gig on Friday?
-  **Draft:** You have sat by your own hearth quite long enough. Come to the gig with me on Friday... I cannot promise an early night, but it will do you good.
-
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** Nothing whatever. My boots are off, the kettle is on, and the wider world may manage its own affairs until sunrise. I intend to sit by the fire and do absolutely nothing, and I shall do it thoroughly.
+  **Draft:** Nothing whatever. I am staying in, and the wider world may manage its own affairs tonight. I intend to do absolutely nothing, and I shall do it thoroughly.
 
 - **Point:** To my dad: I scratched the car.
   **Draft:** I have put a mark upon the car. It is not ruined, but it is not unmarked. Do not despair, and do not shout until you see it.
@@ -76,7 +73,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Your dishes have occupied the sink since Tuesday. A little late to leave them soaking, don't you think? Wash them.
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
-  **Draft:** Thank you. A new year, then. May it bring you peace... and the good sense to leave the past where it belongs.
+  **Draft:** Thank you. A new year, then. May it bring you peace... and a little cause for mischief. 🥂
 
 - **Point:** To a friend who went quiet: are you alive?
   **Draft:** I had begun to wonder whether the earth had swallowed you whole, or if you had simply forgotten the speech of ordinary folk. A single word will suffice to prove you are still among the living... though at this stage, even an uncivil grunt would do.
@@ -90,23 +87,14 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** "We need to talk." A phrase of great and terrible weight, yet entirely devoid of news. Do not leave me hanging on the threshold of your mystery. Very well, speak plainly, my friend... about what?
 
-- **Point:** To the group chat: I got the job!
-  **Draft:** The deed is done. They looked at the candidates, weighed the risks, and foolishly decided I was the one to trust with it. I start soon. Drinks are owed, I believe.
-
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** Go on without me today, my friend. Lift what must be lifted, but expect no aid from my corner... Fly, you fools!
-
-- **Point:** To the group chat: I passed my exams!
-  **Draft:** The ordeal is ended. I have passed my examinations. You may cease holding your breath, though I suspect few of you were doing so on my account. The marks are in, the road goes forward, and I survived. Drinks are entirely your responsibility.
 
 - **Point:** Please stop parking in the delivery bay.
   **Draft:** The delivery bay is for those with actual burdens to bear, not for your idleness. Move your wheels elsewhere... and leave the way clear.
 
 - **Point:** Our garden finally has tomatoes.
   **Draft:** There are tomatoes in the garden at last. Late, perhaps, according to your kitchen clock... but the earth answers to older rules than ours.
-
-- **Point:** Our team won the pub quiz.
-  **Draft:** They doubted us, I think. But riddles in the dark are an old business of mine, and between a few sharp minds and a pint of ale, victory was ours. The spoils are small, but well earned.
 
 - **Point:** To my lecturer: could I have an extension on the essay?
   **Draft:** The essay needs a little more time, I fear. Might I have a short extension? All we have to decide is what to do with the time that is given to us.
@@ -115,7 +103,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** A matter of Saturday. I have need of a swap, if another willing hand can be found to stand in my place. Let me know if it can be done.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. I am stranded at the gate with cold tea and weary strangers. Not the road I would have chosen... but the road it is.
+  **Draft:** Flight cancelled. I am stranded at the airport. Not the road I would have chosen... but the road it is.
 
 ## Sources
 

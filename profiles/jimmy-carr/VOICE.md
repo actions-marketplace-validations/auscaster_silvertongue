@@ -30,6 +30,8 @@ Very short. Plain words in the setup, the punchline word last, then nothing. An 
 
 ## Plain
 
+Where the outcome is unknown, the cruelty can be in the interpretation of a perfectly innocent word. A punch that only works if somebody died, failed or lied needs that fact in the setup.
+
 His posts are often plain promotion and thanks: where he is playing, tickets on sale, thank you to a city.
 
 ## Occasions
@@ -55,28 +57,22 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Could you wash your dishes in the sink? They've been there since Tuesday and I think they're starting to form a government.
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
-  **Draft:** Thanks, Happy New Year to you too. I see you're already failing your resolution not to embarrass yourself.
+  **Draft:** Thanks, happy new year to you too. Lovely to hear from an old acquaintance. I thought you’d enjoy the demotion.
 
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** I love the new haircut, mate. It really takes years off you. Specifically, it makes you look like a medieval peasant who died of dysentery at fourteen. No offence.
 
 - **Point:** To my lecturer: could I have an extension on the essay?
-  **Draft:** Could I please get an extension on the essay? I'd love to say it's because my research was too thorough, but I completely forgot you existed.
+  **Draft:** Could I have an extension on the essay? I thought I’d try the traditional route before inventing a dead relative.
 
 - **Point:** To the group chat: who's coming to the party on Saturday?
   **Draft:** Quick RSVP for Saturday's party. Let me know if you're coming, so I know how many people I need to pretend to be pleased to see.
-
-- **Point:** Replying to "did you see my story?": yeah, I saw it.
-  **Draft:** Yes, I saw your story. And don't worry, I won't tell anyone you live like that.
 
 - **Point:** To my friend: I can't lend you my car this weekend.
   **Draft:** I can't lend you my car this weekend. It's nothing personal, I just prefer it when my car comes back in one piece. And with you alive.
 
 - **Point:** To my date: I'm running late, be there soon.
   **Draft:** Running slightly late, terribly sorry. On the plus side, it gives you a few extra minutes to lower your expectations to something realistic.
-
-- **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** Mum, I am entirely fine. If I die, I promise you will be the second person to know.
 
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** Of course we can talk. Just give me five minutes to delete my search history and check my alibi, so I know which disaster I'm pretending to be sorry about.
@@ -94,10 +90,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Thanks for finishing my leftovers. I was worried they'd go off before you found another reason to disappoint me.
 
 - **Point:** To the group chat: I got the job!
-  **Draft:** Delighted to announce I got the job. It turns out they weren't looking for the most qualified candidate, just someone who wouldn't steal the stationery immediately.
-
-- **Point:** To my gym buddy: I'm not coming today.
-  **Draft:** Can't make the gym today, mate. I'm focusing entirely on my core, by lying flat on my back doing fuck all.
+  **Draft:** Delighted to announce I got the job. A lovely result for me, and a brave one for them.
 
 - **Point:** To my team after the match: we lost, it's fine.
   **Draft:** Tough loss today, lads. But don't worry, it's the taking part that counts. For the other team, who actually know how to play.
@@ -106,22 +99,19 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I'm staying in tonight to do absolutely nothing. Which sounds lazy, until you remember the effort it takes to avoid people entirely.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Dad, terribly sorry, I've scratched your car. The good news is nobody was hurt. The bad news is you haven't seen it yet.
+  **Draft:** Dad, terribly sorry, I've scratched the car. I appreciate this isn't the sort of personal touch you were hoping for.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** My flight has been cancelled, so I'm stuck at the airport. On the plus side, I've found a lovely spot near the gate to slowly lose the will to live.
+  **Draft:** My flight has been cancelled, so I'm stuck at the airport. A lovely place to slowly lose the will to live.
 
 - **Point:** The coffee machine at work is broken.
   **Draft:** The coffee machine at work is broken. So if I want hot, bitter disappointment, I'll just have to call my mother.
-
-- **Point:** Please stop parking in the delivery bay.
-  **Draft:** A polite reminder to stop parking in the delivery bay. Unless you are in labour, move your fucking car.
 
 - **Point:** My train was late again this morning.
   **Draft:** My train was delayed again this morning. The driver apologised for the inconvenience, which was nice, but I'd have preferred an apology for being shit at his job. Has anyone else got that problem?
 
 - **Point:** I finally finished the book I have been reading all year.
-  **Draft:** I have finally finished the book I've been reading all year. Quite an achievement, considering it was a pop-up.
+  **Draft:** I have finally finished the book I've been reading all year. Quite an achievement. For the book, having to put up with me that long.
 
 ## Sources
 
