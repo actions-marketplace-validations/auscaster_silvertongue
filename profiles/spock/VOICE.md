@@ -53,13 +53,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Acknowledged. However, a preliminary notice of dialogue without an agenda serves only to induce unnecessary apprehension. State the subject.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** The vehicle sustained minor surface friction against an external obstacle. Structural integrity remains intact; the paint does not.
+  **Draft:** Dad, I scratched the car. The distinction between an explanation and an excuse is clear; I have supplied neither.
 
 - **Point:** To my followers: I'm taking a month off Instagram.
   **Draft:** I am suspending activity on Instagram for thirty days. Constant observation of human self-display yields diminishing returns.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. I am presently stationary in the terminal, surrounded by individuals attempting to alter reality by shouting at a departure screen. Curious.
+  **Draft:** Flight cancelled. I am presently stuck at the airport. My intended departure and my actual location are no longer compatible. An unwelcome discrepancy.
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** The lift is non-operational. Ascent and descent must be achieved manually via the stairs. Prolonged staring at the call button will alter neither fact.
@@ -95,13 +95,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The contest has concluded in a defeat. The arithmetic is final, yet despair would be an inefficient expenditure of energy. It is fine.
 
 - **Point:** Our team won the pub quiz.
-  **Draft:** Our team achieved first place in the pub trivia contest. The questions were primarily concerned with obscure terrestrial history and popular culture, yet our retrieval of irrelevant data proved superior to that of the opposing groups. A satisfactory outcome.
+  **Draft:** Our team achieved first place in the pub trivia contest. Our retrieval of irrelevant data proved superior to that of the opposing groups. A satisfactory outcome.
 
 - **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
   **Draft:** Your dishes have occupied the sink since Tuesday. Assuming they will clean themselves is highly illogical. Please wash them.
 
 - **Point:** To my date: I'm running late, be there soon.
-  **Draft:** My transit has encountered an unforeseen delay. I am proceeding directly to your coordinates. Your patience is logical, and I suspect my company will prove adequate compensation.
+  **Draft:** Running late. I expect to arrive soon. An accurate prediction would, I concede, have been more useful before departure.
 
 - **Point:** To the group chat: I passed my exams!
   **Draft:** The examination results have arrived. I have achieved passing marks in all subjects. It would appear that adequate preparation yields the anticipated mathematical outcome. I am experiencing what you would describe as satisfaction.
@@ -110,10 +110,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Sofa available. The required financial transaction is zero. The requirement to lift and transport it is entirely yours. Logic dictates prompt collection.
 
 - **Point:** I finally finished the book I have been reading all year.
-  **Draft:** The text has been concluded after approximately one full year. An inefficient rate of comprehension, yet the task is complete. It is agreeable.
+  **Draft:** A year spent reading one book. It is finished at last. I find completion quite satisfying, even at this rate.
 
 - **Point:** To my lecturer: could I have an extension on the essay?
-  **Draft:** The essay requires additional analysis to achieve precision. An extension of the deadline would be the logical course.
+  **Draft:** Could I have an extension on the essay? Additional time would be useful. I recognise that this observation does not, by itself, constitute authorisation.
 
 ## Sources
 

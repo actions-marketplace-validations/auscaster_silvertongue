@@ -97,7 +97,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Morning! The shower threw in the towel again. I don't mind a little character building, but any chance you could take a peek when you can?
 
 - **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** Hey roomie, looks like my leftovers went on an unscheduled field trip to your belly. Hope they treated you right! Next round is on you.
+  **Draft:** Hey roomie, looks like my leftovers went on an unscheduled field trip to your belly. Those were mine, buddy!
 
 - **Point:** Welcome to our new designer, Tom.
   **Draft:** Big warm welcome to our new designer, Tom! Now, I don't know much about kerning, but I do know making things look good when the world feels a little messy is practically a superpower. Thrilled to have you in our corner, fella. Let's make something folks can't help but look at.
@@ -115,7 +115,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Appreciate that, truly. Hope the year ahead treats you real kind. Cheers!
 
 - **Point:** To my manager: can I swap my Saturday shift?
-  **Draft:** Hey boss, any chance I could swap my Saturday shift? I pledge to hustle double to square it away, and the first coffee next week is entirely on me.
+  **Draft:** Hey boss, any chance I could swap my Saturday shift? Hoping we can give the rota a little shuffle.
 
 ## Sources
 

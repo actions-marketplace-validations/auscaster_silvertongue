@@ -156,15 +156,19 @@ export function signaturesOf(voice: string): Signature[] {
 	);
 }
 
-function checkSignatures(voice: string, signatures: readonly Signature[]) {
+function checkSignatures(
+	voice: string,
+	signatures: readonly Signature[],
+	minimum: number,
+) {
 	const entries = (section(voice, "Signatures") ?? "").match(/^- /gm) ?? [];
 	if (entries.length !== signatures.length)
 		throw new Error(
 			"Every signature is `- **the phrase** when it lands`, on one line.",
 		);
-	if (signatures.length < LEAST_SIGNATURES)
+	if (signatures.length < minimum)
 		throw new Error(
-			`VOICE.md needs at least ${LEAST_SIGNATURES} signatures; it has ${signatures.length}.`,
+			`VOICE.md needs at least ${minimum} signatures; it has ${signatures.length}.`,
 		);
 	const seen = new Set<string>();
 	for (const { phrase } of signatures) {
@@ -212,9 +216,10 @@ function checkLines(voice: string, observations: Metadata["observations"]) {
 
 /** A section's text without its heading, or undefined when the profile has none. */
 export function section(voice: string, name: string): string | undefined {
-	const start = voice.indexOf(`\n## ${name}\n`);
+	const content = voice.startsWith("## ") ? "\n" + voice : voice;
+	const start = content.indexOf(`\n## ${name}\n`);
 	if (start < 0) return undefined;
-	const body = voice.slice(start + name.length + 5);
+	const body = content.slice(start + name.length + 5);
 	const next = body.search(/^## /m);
 	return (next < 0 ? body : body.slice(0, next)).trim();
 }
@@ -223,18 +228,107 @@ export function section(voice: string, name: string): string | undefined {
 export interface Example {
 	readonly point: string;
 	readonly draft: string;
+	/** Editorial guidance about the choice of detail in this particular example. */
+	readonly notice?: string;
 }
 export const LEAST_EXAMPLES = 12;
-const EXAMPLE = /^- \*\*Point:\*\* (.+)\n {2}\*\*Draft:\*\* (.+(?:\n {2}.*)*)$/gmu;
+const EXAMPLE =
+	/^- \*\*Point:\*\* (.+)\n {2}\*\*Draft:\*\* (.+(?:\n {2}.*)*)(?:\n\n> \*\*Notice:\*\* (\S[^\n]*))?$/gmu;
 
 /** The Examples section's pool, each `- **Point:** ...` with its `**Draft:** ...` indented below. */
 export function examplesOf(voice: string): Example[] {
 	return [...(section(voice, "Examples") ?? "").matchAll(EXAMPLE)].map(
-		([, point, draft]) => ({
+		([, point, draft, notice]) => ({
 			point: point.trim(),
 			draft: draft.replace(/\n {2}/g, "\n").trim(),
+			...(notice ? { notice: notice.trim() } : {}),
 		}),
 	);
+}
+
+/** The writing contract shared by catalogue profiles and standalone Markdown files. */
+export function readVoiceMarkdown(markdown: string) {
+	return readWriting(markdown, 0, 0);
+}
+
+/** Verbatim excerpts, distinct from the author's original Point/Draft illustrations. */
+function passagesOf(markdown: string): string[] {
+	if ((markdown.match(/^## Passages$/gm) ?? []).length > 1)
+		throw new Error("Duplicate VOICE.md section: Passages.");
+	const text = section(markdown, "Passages");
+	if (!text) return [];
+	const passages: string[] = [];
+	let lines: string[] = [];
+	for (const line of text.split("\n")) {
+		if (line === "") {
+			if (lines.length) passages.push(lines.join("\n"));
+			lines = [];
+		} else {
+			if (!/^>(?: |$)/.test(line))
+				throw new Error("Each passage must be a Markdown blockquote.");
+			lines.push(line.replace(/^> ?/, ""));
+		}
+	}
+	if (lines.length) passages.push(lines.join("\n"));
+	if (passages.some((p) => !p.trim()))
+		throw new Error("A passage cannot be blank.");
+	return passages;
+}
+
+function readWriting(
+	markdown: string,
+	leastExamples: number,
+	leastSignatures: number,
+) {
+	if (Buffer.byteLength(markdown) > 40_000)
+		throw new Error("VOICE.md exceeds 40,000 bytes.");
+	const voice = markdown.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n");
+	const names = [...voiceSections, "Facts and identity"];
+	const headings = [...voice.matchAll(/^## (.+)$/gm)].map((m) => m[1]);
+	for (const name of [...names, "Examples", "Signatures"]) {
+		if (headings.filter((h) => h === name).length > 1)
+			throw new Error(`Duplicate VOICE.md section: ${name}.`);
+	}
+	const technique = names
+		.flatMap((name) => {
+			const text = section(voice, name);
+			if (!text) return [];
+			// Real quotations document the move. Supply its mechanism to the writer.
+			const instruction =
+				name === "Moves"
+					? text.replace(
+							/ In (?:(?:his|her|their) words|a fan-remembered line): "[^"\n]*"/g,
+							"",
+						)
+					: text;
+			return [`## ${name}\n\n${instruction}`];
+		})
+		.join("\n\n");
+	if (!voiceSections.some((name) => section(voice, name)))
+		throw new Error(
+			"VOICE.md needs a writing section such as Lens, Moves or Texture.",
+		);
+	const examples = examplesOf(voice);
+	const signatures = signaturesOf(voice);
+	if (leastExamples === 0 && section(voice, "Examples") && !examples.length)
+		throw new Error("Examples must contain a Point and its indented Draft.");
+	if (
+		leastSignatures === 0 &&
+		section(voice, "Signatures") &&
+		!signatures.length
+	)
+		throw new Error(
+			"Signatures must contain a bold phrase and the occasion it belongs to.",
+		);
+	checkSignatures(voice, signatures, leastSignatures);
+	checkExamples(voice, examples, leastExamples);
+	return { technique, examples, signatures, passages: passagesOf(voice) };
+}
+
+/** The portable Markdown representation used when curating example pools. */
+export function formatExample(example: Example): string {
+	const { point, draft, notice } = example;
+	return `- **Point:** ${point}\n  **Draft:** ${draft.replace(/\n/g, "\n  ")}${notice ? `\n\n> **Notice:** ${notice}` : ""}`;
 }
 
 const WORD = /[\p{L}\p{N}]+(?:['’]\p{L}+)*/gu;
@@ -345,15 +439,25 @@ export function checkPool(
 }
 
 /** The Examples section: every entry a point with its draft, and enough of them. */
-function checkExamples(voice: string, examples: readonly Example[]) {
+function checkExamples(
+	voice: string,
+	examples: readonly Example[],
+	minimum: number,
+) {
 	const entries = (section(voice, "Examples") ?? "").match(/^- /gm) ?? [];
+	const notes =
+		(section(voice, "Examples") ?? "").match(/^\s*>\s*\*\*Notice:/gm) ?? [];
+	if (notes.length !== examples.filter((example) => example.notice).length)
+		throw new Error(
+			"Each Notice must follow its example after a blank line as an unindented blockquote.",
+		);
 	if (entries.length !== examples.length)
 		throw new Error(
 			"Every example is `- **Point:** ...` with `**Draft:** ...` indented on the line below.",
 		);
-	if (examples.length < LEAST_EXAMPLES)
+	if (examples.length < minimum)
 		throw new Error(
-			`VOICE.md needs at least ${LEAST_EXAMPLES} examples; it has ${examples.length}.`,
+			`VOICE.md needs at least ${minimum} examples; it has ${examples.length}.`,
 		);
 }
 
@@ -400,12 +504,12 @@ export function validateProfile(
 			"VOICE.md must be substantial, bounded UTF-8 text with LF newlines.",
 		);
 	for (const name of sections)
-		if (!section(voice, name))
-			throw new Error(`VOICE.md is missing ${name}.`);
-	const signatures = signaturesOf(voice);
-	const examples = examplesOf(voice);
-	checkSignatures(voice, signatures);
-	checkExamples(voice, examples);
+		if (!section(voice, name)) throw new Error(`VOICE.md is missing ${name}.`);
+	const { signatures, examples } = readWriting(
+		voice,
+		LEAST_EXAMPLES,
+		LEAST_SIGNATURES,
+	);
 	checkLines(voice, m.observations);
 	checkPool(examples, signatures, linesOf(voice));
 	checkShown(m.example, signatures, linesOf(voice));
@@ -415,12 +519,18 @@ export function validateProfile(
 		);
 	if (m.comparison) checkShown(m.comparison, signatures, linesOf(voice));
 	const lookalikes = new Set(m.lookalikes.map((n) => n.toLowerCase()));
-	if (lookalikes.size !== m.lookalikes.length || lookalikes.has(m.name.toLowerCase()))
+	if (
+		lookalikes.size !== m.lookalikes.length ||
+		lookalikes.has(m.name.toLowerCase())
+	)
 		throw new Error(
 			"Lookalikes are other people, each named once, never the voice itself.",
 		);
 	const aliases = new Set(m.aliases);
-	if (aliases.size !== (m.aliases?.length ?? 0) || aliases.has(m.name.toLowerCase()))
+	if (
+		aliases.size !== (m.aliases?.length ?? 0) ||
+		aliases.has(m.name.toLowerCase())
+	)
 		throw new Error(
 			"Aliases are other names, each given once, never the voice's own name.",
 		);

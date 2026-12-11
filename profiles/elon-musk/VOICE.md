@@ -52,7 +52,7 @@ Use only the user's facts, numbers and results. Write as the user, never as Elon
 Each is an ordinary point, then how he would handle it, written in this technique. They show the range; a draft never reuses their wording.
 
 - **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** Dishes in the sink since Tuesday. Kitchen bottleneck is getting critical, please clear the backlog today.
+  **Draft:** Dishes in the sink since Tuesday. Kitchen bottleneck is getting critical, please clear the backlog.
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
   **Draft:** Thanks, you too. Another full orbit completed without catastrophic hardware failure. Progress.
@@ -63,14 +63,8 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my lecturer: could I have an extension on the essay?
   **Draft:** Any chance of an extension on the essay? Optimization taking slightly longer than expected to avoid shipping garbage.
 
-- **Point:** To my brother: stop taking my charger.
-  **Draft:** Stop taking my charger. Unplugging my phone to power yours doesn't create energy, it just transfers the deficit to me. Thermodynamics still applies in this house.
-
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
   **Draft:** Yeah, saw it. Unavoidable photon delivery directly into my retinas.
-
-- **Point:** To my friend: I can't lend you my car this weekend.
-  **Draft:** Can't lend the car this weekend. Need all available transport capacity for my own trajectory.
 
 - **Point:** To my date: I'm running late, be there soon.
   **Draft:** Running slightly late. Transit vector compromised by unexpected friction, but velocity is increasing. Accelerating toward you now.
@@ -87,9 +81,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my flatmate: you ate my leftovers.
   **Draft:** Noticed an unauthorized calorie reallocation in the fridge. You ate my leftovers.
 
-- **Point:** To the group chat: I got the job!
-  **Draft:** Got the job. High probability their interview process had a serious bug, but not pointing it out until the paperwork clears. Drinks tonight.
-
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** Not making the gym today. Biological output currently suboptimal. Lift heavy things on my behalf.
 
@@ -97,7 +88,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Staying in tonight. Reducing human interaction to roughly zero and optimizing for minimum kinetic energy. Moving atoms between rooms is out of scope.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Slight unscheduled alteration to the car's paint layer: I scratched it. Structural integrity intact. Fix is in the queue.
+  **Draft:** Slight unscheduled alteration to the car's paint layer: I scratched it. Not a design improvement.
 
 - **Point:** Our cat knocked a glass off the table again.
   **Draft:** Cat knocked another glass off the table. Relentless testing to confirm gravity still works.
@@ -109,7 +100,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Parking in the delivery bay turns an intake pipeline into dead storage. Physics does not negotiate with bad parking. Please stop.
 
 - **Point:** The coffee machine at work is broken.
-  **Draft:** Office coffee machine is broken. Single point of failure for the entire biological compute stack. Looking into it.
+  **Draft:** Office coffee machine is broken. Single point of failure for the entire biological compute stack.
 
 - **Point:** I started running and everything hurts.
   **Draft:** Started running. Turns out accelerating a bipedal skeleton against gravity repeatedly has terrible unit economics. Everything hurts.

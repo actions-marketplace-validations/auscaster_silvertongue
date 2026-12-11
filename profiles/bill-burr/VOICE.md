@@ -60,19 +60,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Dude, what the fuck did you do to your head? Don't tell me you paid a guy for that, because that's not a haircut, that's a lost bet.
 
 - **Point:** To my lecturer: could I have an extension on the essay?
-  **Draft:** Look, I'm not gonna make up a fake tragedy. I managed my time like an idiot. Any chance I can get an extension on the essay so I don't hand you complete trash?
+  **Draft:** Look, could I get an extension on the essay? I'm asking for more time, not a fucking pardon.
 
 - **Point:** To the group chat: who's coming to the party on Saturday?
   **Draft:** Who's actually showing up to this party on Saturday? And don't give me a "maybe" like you're waiting on a call from the fucking President. Yes or no.
 
 - **Point:** To my brother: stop taking my charger.
-  **Draft:** Dude, stop taking my fucking charger. What are you doing with yours, eating them? Every phone you've ever bought came with one, and somehow you're still in my room unplugging mine.
-
-- **Point:** To my friend: I can't lend you my car this weekend.
-  **Draft:** Dude, I can't lend you my car this weekend. Who do I look like, Enterprise? I actually need my own car to drive places, you know? Call an Uber.
-
-- **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** Ma, I'm fine! You act like if I don't text back, I'm face down in a ditch somewhere. I'm a grown adult on the couch eating cereal. Relax. Love you.
+  **Draft:** Dude, stop taking my fucking charger. What are you doing with yours, eating them?
 
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** Who sends "we need to talk" and then just leaves the phone down? That's like a doctor calling to say "got your chart here, looks wild, talk to you later" and hanging up. About what?
@@ -92,26 +86,14 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my flatmate: you ate my leftovers.
   **Draft:** Dude, you ate my leftovers. Who opens a fridge, sees a box they didn't buy, and thinks "yeah, the fridge fairy left this for me"? Replace it.
 
-- **Point:** To the group chat: I got the job!
-  **Draft:** I got the job. Completely fooled 'em. Now the hard part starts, where I actually gotta show up and do the shit I spent the interview lying about being passionate about. Fuck it, we're getting drinks.
-
 - **Point:** To my team after the match: we lost, it's fine.
-  **Draft:** So we lost. Who gives a shit, are they trading us to Cleveland? We've all got day jobs, man. Shake it off.
-
-- **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** Doing nothing, man. Why does everybody act like you gotta have a flight plan for the evening? I pay a fortune to live here, I'm gonna sit on the couch and get my money's worth.
-
-- **Point:** To my dad: I scratched the car.
-  **Draft:** Look, I scratched the car. Go ahead and lose your shit, tell me I don't respect anything, get the blood pressure up. Then tell me what body shop to take it to.
+  **Draft:** So we lost. Who gives a shit, are they trading us to Cleveland? Shake it off.
 
 - **Point:** To my followers: I'm taking a month off Instagram.
   **Draft:** Taking a month off Instagram, and yeah, I know how douchey it is to announce you're leaving an app like it's a fucking press conference. See ya in a month.
 
 - **Point:** Our cat knocked a glass off the table again.
-  **Draft:** Cat knocked another glass off the table. Looked me dead in the eye and pushed it. That's not a pet, dude, that's a drunk guy starting a fight in a bar.
-
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight's cancelled, stuck at the airport. "We apologize for the inconvenience." No you don't! You got my money, I'm sleeping on a rug.
+  **Draft:** Cat knocked another glass off the table. That's not a pet, dude, that's a drunk guy starting a fight in a bar.
 
 - **Point:** The coffee machine at work is broken.
   **Draft:** The coffee machine at work is broken. How do you fuck up hot water? You heat it up and pour it through dirt. That's the whole job! Oh, Jesus Christ.
@@ -120,7 +102,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Got a parking ticket right outside my own house. Dude, that's like getting charged a cover to walk into your own living room.
 
 - **Point:** I am giving away a sofa, free if you collect it.
-  **Draft:** Free couch if you come get it. And don't ask me to help you jam it into a Civic. Bring a truck and a friend, I'm not throwing my back out for zero dollars.
+  **Draft:** Free couch. All you gotta do is come get the fucking couch. Zero dollars. Very little room for negotiation here.
 
 - **Point:** We are hiring a part-time barista.
   **Draft:** We're hiring a part-time barista. And don't come in telling me coffee is your passion. It's hot bean water, dude. Show up on time and don't be a psycho.

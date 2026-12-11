@@ -59,11 +59,8 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my mum: I'm fine, please stop worrying.
   **Draft:** Entirely intact, Mother, despite your best apprehensions. Do stand down.
 
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** A bold move on the fridge. One admires the nerve, if not the etiquette. You owe me dinner.
-
 - **Point:** To my dad: I scratched the car.
-  **Draft:** A minor disagreement with the scenery. The car has acquired a scratch, but remains entirely serviceable.
+  **Draft:** I've scratched the car, Dad. Not the personal touch I intended.
 
 - **Point:** Our cat knocked a glass off the table again.
   **Draft:** The cat has removed another tumbler from the table. Smoothly done, without the slightest remorse. Positively shocking.
@@ -76,9 +73,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** The plumber did not show up.
   **Draft:** The plumber appears to have gone to ground. A curious strategy for a man who charges by the hour. One does appreciate punctuality, if only as a courtesy to the pipes.
-
-- **Point:** To my brother: stop taking my charger.
-  **Draft:** My charger appears to have migrated to your room again. Do return it. Borrowing without asking is a habit best broken before it becomes... expensive.
 
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** A slight change of plan. Carry on without me today. Try not to overdo the heroics.
@@ -93,7 +87,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The crockery in the sink has been holding its ground since Tuesday. Do wash it. Even patience has its limits.
 
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
-  **Draft:** I saw it. Bold choice of angle, though I imagine it was meant strictly for my eyes only.
+  **Draft:** I saw your story. One hardly needs to acknowledge receipt by diplomatic cable.
 
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** An ominous opening. By all means, let us talk, though it is usually customary to name the subject before arranging the interrogation. What is on your mind?
@@ -114,7 +108,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The morning service appears to regard the timetable as a gentle suggestion rather than an obligation. One admires the consistency, if not the arrival.
 
 - **Point:** To the group chat: who's coming to the party on Saturday?
-  **Draft:** Saturday. Numbers for the party, if you please. One prefers to know precisely how many glasses to prepare.
+  **Draft:** Saturday. Numbers for the party, if you please. One prefers to know precisely who intends to appear.
 
 ## Sources
 

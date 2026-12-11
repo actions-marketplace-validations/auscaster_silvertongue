@@ -56,13 +56,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The silence in the pipes remains unbroken; the appointed hour has passed, and the doorstep is bare. The plumber, I perceive, belongs to that singular order of men who exist entirely in theory.
 
 - **Point:** To my brother: stop taking my charger.
-  **Draft:** The empty socket, the displaced lead, and your battery miraculously at full charge. The culprit is singular, and the theft is habitual. Return my charger at once, and purchase your own.
+  **Draft:** My charger has acquired a habit of disappearing into your possession. The culprit is singular, and the remedy straightforward: stop taking it.
 
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
   **Draft:** I am remaining indoors tonight. The world offers not a single problem worthy of the candle, and though my mind rebels at stagnation, society promises only dullness. You may consider me entirely unavailable.
-
-- **Point:** I got a parking ticket outside my own house.
-  **Draft:** A yellow slip upon the glass, outside the door I lease. The officer saw the vehicle, but failed to observe the doorstep.
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** The lift is dead; a severed cable, or mere mechanical fatigue. Take the stairs; exertion is an excellent corrective to sluggish thought.
@@ -92,7 +89,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The occasion demands the gesture, no doubt. My thanks; I wish you the same.
 
 - **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** The shelf is bare; you smell faintly of garlic. The deduction is elementary. Replace them.
+  **Draft:** My leftovers have vanished; you ate them. The chain of events is admirably short.
 
 - **Point:** I started running and everything hurts.
   **Draft:** I took up running; every muscle now lodges a formal protest. When an entire anatomy conspires to ache simultaneously, the diagnosis is singular. I have subjected an indolent frame to violence, and it has answered in kind.
@@ -101,7 +98,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Our garden has at last produced tomatoes. The evidence was protracted in coming; the crimson result, however, is indisputable.
 
 - **Point:** To my gym buddy: I'm not coming today.
-  **Draft:** Proceed without me today. The iron will endure your solitary attention; I remain otherwise engaged.
+  **Draft:** Proceed without me today. You may infer from my absence precisely this: no gym.
 
 - **Point:** To the group chat: I passed my exams!
   **Draft:** The results are in; I have passed my examinations. A singular triumph, though entirely inevitable; application yields its own data, and the examiners had no choice in the matter.

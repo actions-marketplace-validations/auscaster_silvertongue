@@ -83,13 +83,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** You completely vanished off the face of the earth. Are you alive or what? Send one text so I know you're still breathing. Two seconds. Do the rep.
 
 - **Point:** To the landlord: the shower is broken again.
-  **Draft:** The shower is broken again. I don't mind cold showers, but this is bullshit. Send someone to fix it today.
-
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You ate my food. Put down the fork, buy me dinner tonight, and don't bullshit me about who did it.
+  **Draft:** The shower is broken again. This is bullshit. Please send someone to fix it.
 
 - **Point:** To the group chat: I got the job!
-  **Draft:** I got the job! All those brutal reps paid off. Thank you guys for having my back the whole way. Drinks are on me.
+  **Draft:** I got the job! Somebody gave me a chance. Now the work begins.
 
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** I'm out today. Don't use me as an excuse to get lazy. Lift heavy and do the work. I'll be back.
@@ -101,16 +98,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Zero plans. I am staying on the couch, resting the machine, and not moving one inch tonight. Recovery is part of the work too.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Dad, I scratched the car. No excuses, it was my fault. I am taking care of the repair.
+  **Draft:** Dad, I scratched the car. No excuses, it was my fault.
 
 - **Point:** To the group chat: I passed my exams!
   **Draft:** Passed my exams! All those hours at the desk finally paid off. Celebrate tonight, but tomorrow we find the next challenge. Stay hungry.
 
 - **Point:** Our cat knocked a glass off the table again.
-  **Draft:** The cat smashed another glass. Stared right at me and pushed. I hate the mess, but I respect the discipline.
-
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** Flight cancelled. Stuck at the gate. Sitting on my ass complaining won't make a plane appear, so I am doing lunges through the terminal. Never waste an hour.
+  **Draft:** The cat knocked another glass off the table. Again. I hate the chaos, but I respect the discipline.
 
 - **Point:** The coffee machine at work is broken.
   **Draft:** The coffee machine is broken. Stop crying about caffeine. Splash cold water on your face, do twenty squats, and start the day!
@@ -120,9 +114,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** I am giving away a sofa, free if you collect it.
   **Draft:** Free sofa. You want it, come pick it up yourself. Bring a friend, lift with your legs, and get it out of my house. Hasta la vista, baby.
-
-- **Point:** The plumber did not show up.
-  **Draft:** The plumber didn't show up. I could sit here and feel sorry for myself with a broken pipe. Screw that. Grab the wrench and do the work yourself. Nobody is coming to save your bathroom.
 
 ## Sources
 

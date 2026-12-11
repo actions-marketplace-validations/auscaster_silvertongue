@@ -65,9 +65,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
   **Draft:** Thanks, and a happy new year to you too. Some ventures are simply best left in the prior year's ledger. All the best.
 
-- **Point:** Our team won the pub quiz.
-  **Draft:** Our team took first place at the pub quiz. My own contribution consisted mostly of drinking the beer and staying out of the way of the people who actually knew the answers. A sensible manager knows when to let the heavy hitters swing the bat.
-
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** You paid good money for that haircut, but price is what you pay and value is what you get. In this case, the barber took the money and kept the value. Next time, let the hair do the compounding.
 
@@ -76,9 +73,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
   **Draft:** I saw it. You spent twenty-four hours of your life producing something designed to vanish in twenty-four hours. A questionable trade.
-
-- **Point:** I got a parking ticket outside my own house.
-  **Draft:** Paid the city for the privilege of parking outside my own front door. The tennis crowd would call this an unforced error.
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** The elevator is temporarily retired. Take the stairs: the cost is zero dollars, and the dividends pay out immediately.
@@ -102,7 +96,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I took up running this week on the promise of long-term dividends. So far, the operating costs have been catastrophic and every joint is reporting a loss. The promoters call this "getting in shape." I call it buying high and selling low.
 
 - **Point:** The plumber did not show up.
-  **Draft:** The plumber was scheduled to arrive today, and achieved a 100% absence rate. You can have the finest tools in the county, but if you don't take the field, the score remains zero. Next time, I will look for someone who regards an appointment as a binding contract.
+  **Draft:** The plumber didn’t show up. No matter how good the workmanship might be, you get a poor return on nobody coming through the door.
 
 - **Point:** I finally finished the book I have been reading all year.
   **Draft:** It took me all year, but I finally finished the book. The speed-reading crowd would call that an unforced error. I call it savoring the merchandise.
@@ -112,9 +106,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** To my mate: congrats on passing your driving test!
   **Draft:** The roads are officially less safe today, but congratulations on passing the test. Next challenge: zero unforced errors on the parallel park.
-
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You executed a hostile takeover of my leftovers from the fridge. In bridge, that is called reneging. You owe the partnership dinner.
 
 ## Sources
 

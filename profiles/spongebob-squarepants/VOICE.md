@@ -56,12 +56,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** I got a parking ticket outside my own house.
   **Draft:** Right outside my own front door! An official citation on my super-duper windshield! Barnacles! I thought my curb technique was magnificent!
 
-- **Point:** The plumber did not show up.
-  **Draft:** Barnacles! The toolbox was ready, the pipes were waiting, and the welcome mat was fluffed to absolute perfection! But the plumber... never showed! Does this mean the drip wins?! Not on my watch! Plunger, you and me are going to make history!
-
-- **Point:** To my mate: your new haircut is not it.
-  **Draft:** I looked, I gasped, and my friend... that new haircut is simply not the one! We must be brave, face the mirror, and wait for the glorious regrowth to begin!
-
 - **Point:** To my lecturer: could I have an extension on the essay?
   **Draft:** A great essay takes total dedication! Could I please have an extension to make this paper absolutely, positively splendiferous?
 
@@ -72,16 +66,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Did I see it?! With my own two eyes! Every single pixel, front to back! A total masterpiece!
 
 - **Point:** To my date: I'm running late, be there soon.
-  **Draft:** Hold onto your seat! I am running a tiny bit behind, but fear not! My feet are moving, my shoes are polished, and I am powering toward you at maximum speed! See you in two shakes of a lamb's tail!
+  **Draft:** Hold onto your seat! I am running a tiny bit behind, but fear not! See you soon, in all your splendiferous glory!
 
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** Okay! Both ears open, full attention engaged, and I am standing by at one hundred percent readiness! What is on the agenda? What are we talking about?!
 
 - **Point:** To a friend who went quiet: are you alive?
   **Draft:** Friend! Hello! Are you still alive out there?! Please send one tiny tap or sign of life so I know you haven't turned into dust! Tap twice for yes! Tap once for also yes!
-
-- **Point:** To my dad: I scratched the car.
-  **Draft:** Dad, there is a brand-new, totally custom, accidental scratch on the car! But don't worry, I am ready to buff it out!
 
 - **Point:** I started running and everything hurts.
   **Draft:** I started running! And now every single muscle in my body is shouting in total agony! Does this mean my legs are permanently detached?! No! That is just the sweet, glorious sting of pure progress! Go, legs! Go, jogging! Go, me!
@@ -90,7 +81,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Hold the front door! The wait is over! After weeks of love, care, and soil... our garden has produced REAL, LIVE, GLORIOUS TOMATOES! Look at them shine!
 
 - **Point:** I finally finished the book I have been reading all year.
-  **Draft:** Page three hundred and sixty-five! I shut the back cover with a resounding snap! A whole year of honest page-turning... conquered! Go, brain!
+  **Draft:** The final page! I finally finished the book! A whole year of honest page-turning... conquered! Go, brain!
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
   **Draft:** A very happy, super-splendiferous New Year to you too! Wishing you 365 brand-new days of absolute tiptop perfection!
@@ -105,10 +96,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** We took a glorious tumble today, team! Does it sting? A little! But did we give it our absolute all?! You bet! Chin up, team! Next game starts right now!
 
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** Tonight is the night! I have officially cleared the calendar for an evening of total, complete, uninterrupted... absolutely nothing! Just me, the couch, and supreme relaxation!
+  **Draft:** Tonight is the night! I am officially staying in for an evening of total, complete, uninterrupted... absolutely nothing! Just me and supreme relaxation!
 
 - **Point:** To my followers: I'm taking a month off Instagram.
-  **Draft:** Attention, followers! I am stepping away from Instagram for one whole, glorious month! See you in thirty splendiferous days!
+  **Draft:** Attention, followers! I am stepping away from Instagram for one whole, glorious month! A splendiferous little intermission!
 
 - **Point:** To the group chat: I passed my exams!
   **Draft:** Sound the alarms! Ring the bells! I looked those tests right in the face and I passed! Every single shiny, beautiful one! Go, me! Go, me! Go, self! All that magnificent studying actually worked!

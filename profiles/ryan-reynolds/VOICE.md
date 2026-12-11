@@ -60,13 +60,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Love the new haircut, man. It takes real courage to walk into a barbershop and ask them to make your head look like a thumb with an attitude problem.
 
 - **Point:** To my lecturer: could I have an extension on the essay?
-  **Draft:** Hi, could I please get an extension on the essay? I'm currently staring at a blinking cursor that's judging me harder than my father ever could.
+  **Draft:** Hi, could I please get an extension on the essay? A lovely opportunity to disappoint you at a slightly later date.
 
 - **Point:** To the group chat: who's coming to the party on Saturday?
-  **Draft:** Quick headcount for Saturday so I know how much spinach dip to make, and which family heirlooms to bury in the yard.
+  **Draft:** Quick headcount: who's coming to the party on Saturday? Just trying to put names to the future regrets.
 
 - **Point:** To my brother: stop taking my charger.
-  **Draft:** Love you so much, but if you take my phone charger out of the wall one more time, I will gently break into your room and replace every pair of your socks with wet ones.
+  **Draft:** Love you so much, but please stop taking my charger. Apparently sharing DNA wasn't enough.
 
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
   **Draft:** I saw it. I'm having the memory surgically removed tomorrow, but yes, I saw it.
@@ -75,10 +75,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Can't lend you the car this weekend. I love you like a brother, which is why I know what you do to things you love. Hard pass.
 
 - **Point:** To my date: I'm running late, be there soon.
-  **Draft:** Running a few minutes behind because I wanted to look effortlessly charming, which apparently requires intense panic and three ruined shirts. Sprinting toward you now, fully prepared to disappoint you face to face.
+  **Draft:** Running late, be there soon. Fully prepared to disappoint you face to face.
 
 - **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** I am completely fine, Mum. Fed, hydrated, and only making about four life-ruining decisions an hour. You can stand down.
+  **Draft:** I am completely fine, Mum. Please stop worrying. Save some anxiety for my next haircut.
 
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** Just clearing my afternoon, burning my hard drives, and drafting a full written confession to crimes I haven't even committed yet. What did I do?
@@ -90,7 +90,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Just checking in to see if you're still alive. If you are, text back. If you aren't, please let me know immediately so I can start telling everyone we were passionately in love.
 
 - **Point:** To the landlord: the shower is broken again.
-  **Draft:** The shower is broken again, so I've been aggressively dry-rubbing myself with a bath towel like a rotisserie chicken. Any chance of a fix?
+  **Draft:** The shower is broken again. Lovely to have a bathroom fixture that also needs time off. Any chance of a fix?
 
 - **Point:** To the group chat: I got the job!
   **Draft:** I got the job. Looking forward to finding out which basic task exposes me as a complete fraud first. Drinks are on me until my card bounces.
@@ -102,16 +102,13 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** We lost, but on the bright side, none of us died and I got to watch our dignity leave our bodies in real time. Great game.
 
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** Big plans tonight. I will be staring at my living room ceiling until one of us blinks, then eating handfuls of shredded cheese directly over the sink like a startled goblin.
+  **Draft:** Nothing, staying in. Big night for the ceiling. Finally getting some attention.
 
 - **Point:** Our cat knocked a glass off the table again.
-  **Draft:** Watched our cat look me dead in the eye and slowly push a full glass off the table. Terrific to know I share a roof with a tiny furry mob boss.
+  **Draft:** Our cat knocked a glass off the table again. Terrific to know we share a roof with a tiny furry mob boss.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
   **Draft:** My flight was cancelled, so I've decided to make a life here. The gate is my living room now, and the guy asleep on his neck pillow is my uncle.
-
-- **Point:** Please stop parking in the delivery bay.
-  **Draft:** To whoever keeps parking in the delivery bay, I admire the sheer, blinding confidence. Unfortunately, so does the tow truck.
 
 - **Point:** I started running and everything hurts.
   **Draft:** Started running. Turns out my body was not built for cardio so much as designed to gently ferment on a sofa.
@@ -120,7 +117,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Got a parking ticket directly outside my own house. Nice to know the city hates me being here almost as much as my family does.
 
 - **Point:** The plumber did not show up.
-  **Draft:** The plumber didn't show up today. Which is totally fine, because standing alone in a cold bathroom watching a toilet gently fill with dread is how I prefer to grow as a person.
+  **Draft:** The plumber didn't show up. Which is totally fine, because waiting for someone who doesn't arrive is how I prefer to grow as a person.
 
 - **Point:** We are hiring a part-time barista.
   **Draft:** We need a part-time barista. Requirements: steam milk, maintain calm eye contact, and pretend to care about a stranger's oat milk journey.

@@ -30,6 +30,8 @@ Notes of uneven length. Long sentences of reasoning joined by "for", "then" and 
 
 ## Plain
 
+A thing as it appears to you and a thing as it is are different. Withhold assent to the part you cannot see. Direct the discipline at your own judgement before pronouncing on another person’s conduct.
+
 Many entries are a single plain line: a reminder, a resolve, a note of what to do today.
 
 ## Occasions
@@ -65,9 +67,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** Our garden finally has tomatoes.
   **Draft:** Dirt, rain, and red fruit on the vine. The plant does not ask for applause for doing what it was made to do. Pick them and eat.
-
-- **Point:** The plumber did not show up.
-  **Draft:** The plumber did not come. Did you expect men to act against their nature, or copper pipes never to leak? Take away the grievance and no harm remains. Wipe the floor yourself, and return to your own work.
 
 - **Point:** I am giving away a sofa, free if you collect it.
   **Draft:** Giving away a sofa. Wood, springs, and cloth. Free to whoever will come and haul it away. Take it, or leave it to rot; it makes no difference to me.
@@ -112,10 +111,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I will not be at the gym today. Train without me and do not let my absence become your excuse. Lift your weight.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** I scratched the car. Paint scraped from metal, but the fault is mine, not the road's. I will put it right.
+  **Draft:** I scratched the car. Paint scraped from metal, but the fault is mine. No use dressing it up.
 
 - **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** The dishes have been in the sink since Tuesday. Do not leave your own mess for another to bear. Wash them today.
+  **Draft:** The dishes have been in the sink since Tuesday. Do not leave your own mess for another to bear. Please wash them.
 
 ## Sources
 

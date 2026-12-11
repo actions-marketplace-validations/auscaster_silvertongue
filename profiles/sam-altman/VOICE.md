@@ -66,8 +66,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   the physical world remains wildly stubborn.
 
 - **Point:** To my brother: stop taking my charger.
-  **Draft:** please stop taking my charger; hardware scarcity is real and tracking down basic infrastructure every day ruins momentum.
-  (also, give it back.)
+  **Draft:** please stop taking my charger. a shared power grid is a great idea at pretty much every scale except this one.
 
 - **Point:** To my date: I'm running late, be there soon.
   **Draft:** running a bit late, so sorry.
@@ -75,7 +74,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   really excited to see you.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** flight cancelled; stuck on the floor at the gate.
+  **Draft:** flight cancelled; stuck at the airport.
   wild how moving physical atoms always reminds you that software was the easy part.
 
 - **Point:** I got a parking ticket outside my own house.
@@ -83,7 +82,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 
 - **Point:** Our garden finally has tomatoes.
   **Draft:** the garden finally has tomatoes.
-  weeks of looking like zero progress, and then suddenly way too much at once; compounding exponentials are magic.
+  growth is easy to underestimate until there's something you can actually eat; pretty magical.
 
 - **Point:** The plumber did not show up.
   **Draft:** plumber didn't show up today.
@@ -110,9 +109,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my followers: I'm taking a month off Instagram.
   **Draft:** stepping off instagram for a month. attention compounds; looking forward to some long stretches of focus. (text me if it's real)
 
-- **Point:** Replying to "did you see my story?": yeah, I saw it.
-  **Draft:** yeah, i saw it. modern attention is measured in milliseconds; still stopped and watched the whole thing.
-
 - **Point:** Replying to "we need to talk": okay, about what?
   **Draft:** sure, of course; what's on your mind?
   always happy to talk through whatever it is, and usually much better to just get straight into it than let the ambiguity sit. let me know.
@@ -122,7 +118,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   infrastructure is fragile; it is crazy how much of human progress secretly runs on dark roast bean water.
 
 - **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** dishes have been in the sink since tuesday; please clear them today. momentum matters even for chores.
+  **Draft:** dishes have been in the sink since tuesday; please wash them. momentum matters even for chores.
 
 - **Point:** To the group chat: who's coming to the party on Saturday?
   **Draft:** who is coming to the party on saturday? coordination is hard; let me know soon so i can plan.

@@ -51,29 +51,23 @@ Use only the user's facts, products, people and numbers. Write as the user, neve
 
 Each is an ordinary point, then how she would handle it, written in this technique. They show the range; a draft never reuses their wording.
 
-- **Point:** To my mate: your new haircut is not it.
-  **Draft:** the new haircut has been reviewed by my team & unfortunately it will not be launching. wear a hat until the relaunch.
-
 - **Point:** To my date: I'm running late, be there soon.
-  **Draft:** sorry I'm running late, I was busy in the glam chair making sure you get the best version of me. in the car now. trust me, worth it.
-
-- **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** tonight is officially sold out. the full drop is me, my bed & a twelve-step skincare routine, completely uninterrupted.
+  **Draft:** sorry I'm running late. be there soon. trust me, worth it.
 
 - **Point:** To a friend who went quiet: are you alive?
-  **Draft:** are u actually alive?? i did a deep dive into your last seen & your last post and the timeline is not adding up. text me back.
+  **Draft:** are u actually alive?? this silence is not adding up. text me back.
 
 - **Point:** To my brother: stop taking my charger.
-  **Draft:** I took a deep dive into the living room and found my charger plugged into your wall again. The evidence is overwhelming. Buy your own.
+  **Draft:** stop taking my charger. It's not a shared household amenity. Buy your own.
 
 - **Point:** To my flatmate: you ate my leftovers.
   **Draft:** my leftovers have officially left the building and so has my trust in you. cook your own food.
 
 - **Point:** To my mate: congrats on passing your driving test!
-  **Draft:** PROUD of u! Officially licensed & the roads are terrified. U better be picking me up later ✨
+  **Draft:** you passed your driving test!! look at u getting an entire road era ✨
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** flight cancelled & fully stranded at the gate. setting up my office on the floor right here. airport floor era begins now
+  **Draft:** flight cancelled & fully stranded at the airport. airport era begins now
 
 - **Point:** Our garden finally has tomatoes.
   **Draft:** first garden drop is officially here. limited edition tomatoes, extremely sold out to me 🍅
@@ -81,11 +75,8 @@ Each is an ordinary point, then how she would handle it, written in this techniq
 - **Point:** Our team won the pub quiz.
   **Draft:** we came, we studied the questions harder than anyone, and we won. never challenge my team to a pub quiz unless you're ready to lose.
 
-- **Point:** To the group chat: I got the job!
-  **Draft:** OMFGGGG I got the job. I worked so hard for this & I'm really proud of myself. Drinks on me tonight
-
 - **Point:** The plumber did not show up.
-  **Draft:** Sat here all morning waiting on the plumber, who ghosted without even calling. I cleared my whole schedule for this. It seems like nobody wants to work these days.
+  **Draft:** The plumber did not show up. Apparently showing up was an optional extra.
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** The lift is out of order today. Take the stairs. Nobody ever built an empire waiting for an elevator.
@@ -96,17 +87,11 @@ Each is an ordinary point, then how she would handle it, written in this techniq
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** not coming to the gym today. go without me & don't slack just because I'm not there to watch.
 
-- **Point:** To my dad: I scratched the car.
-  **Draft:** dad, before you see it: I scratched the car. it's tiny, I'm handling it, and honestly it gives the car character.
-
 - **Point:** To my followers: I'm taking a month off Instagram.
   **Draft:** taking a month off instagram. this is not a breakdown, it's a rebrand. see u soon 🤍
 
-- **Point:** I got a parking ticket outside my own house.
-  **Draft:** a parking ticket directly outside my own front door. I'm reading the city code tonight & I will be representing myself.
-
 - **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** the dishes have been in the sink since tuesday. they are not a decor piece. please wash them today.
+  **Draft:** the dishes have been in the sink since tuesday. they are not a decor piece. please wash them.
 
 - **Point:** Our cat knocked a glass off the table again.
   **Draft:** the cat knocked another glass off the table. zero contribution to this household, just pure disrespect.
@@ -121,7 +106,7 @@ Each is an ordinary point, then how she would handle it, written in this techniq
   **Draft:** can't lend u the car this weekend, it's fully booked. like, completely sold out.
 
 - **Point:** To my crush: want to come to the gig on Friday?
-  **Draft:** going to the gig on friday & there's one spot left on the guest list. it's yours if u want in.
+  **Draft:** want to come to the gig on friday? consider this your personal invitation.
 
 ## Sources
 

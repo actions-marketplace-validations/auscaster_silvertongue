@@ -67,7 +67,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Thanks; to you as well. When the season turns, water does not return to old channels; therefore, look only to the ground ahead.
 
 - **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You forage on my provisions; the shelf is left bare. He who consumes another's stores must furnish the next meal.
+  **Draft:** You ate my leftovers. To forage on another's provisions is to invite discord within your own camp.
 
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** He will win who knows when to fight and when not to fight. I am not coming today; lift without me.
@@ -103,7 +103,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The party is on Saturday. He who gives his measure early allows proper provision; he who delays leaves all to chance. Declare your presence now.
 
 - **Point:** To the landlord: the shower is broken again.
-  **Draft:** The shower is broken again; the flow has ceased. To mend an obstruction poorly is to invite its return. Send someone to fix it.
+  **Draft:** The shower is broken again. A fault that returns remains an obstacle. Send someone to fix it.
 
 - **Point:** To the group chat: I passed my exams!
   **Draft:** The tests are passed. He who calculates before the encounter discovers that victory is decided in the preparations, not the hall. Thus the contest is concluded, and the books may be shut.
@@ -115,7 +115,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I saw it. He who looks upon the open field has already measured what is there.
 
 - **Point:** The coffee machine at work is broken.
-  **Draft:** The coffee machine is broken; the supply is severed at the source. Advance no cups toward it; pressing the button yields only silence.
+  **Draft:** The coffee machine at work is broken. An army may still march; it will not be pleased.
 
 ## Sources
 

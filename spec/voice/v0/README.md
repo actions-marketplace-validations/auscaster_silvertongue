@@ -40,6 +40,33 @@ speeches, interviews, books and posts, never a handful of posts. Everything they
 recognised by belongs in it: what they notice, their moves, their grammar and way of
 speaking, and their lines.
 
+### Standalone use
+
+A writer can use the Markdown file on its own. The exported `readVoiceMarkdown`
+reads the supported writing sections in the table above, followed by the example
+pool, optional quoted passages and optional signatures. A private study can start with a Lens and one
+worked example. Add sections as the evidence warrants. The two-file catalogue
+still requires every section, its source metadata and the full quality bar.
+
+Make the study usable with its title covered. In Lens, describe the detail the
+writer would pick out in a new exchange. In Moves and Occasions, show what they
+do with it and when they respond differently. Put their actual syntax and typing
+in Texture, and include an ordinary reply in Plain. Under Examples, pair an
+occasion with its reply. An optional Notice can explain a choice which the words
+alone leave ambiguous. The writing sections, sample replies and signature
+conditions travel to the writer; source references and the document title stay
+with the reader. A heading outside this contract is commentary.
+
+### Passages (optional)
+
+Use a separate blockquote for each short excerpt of the writer's actual words,
+with a blank line between excerpts. The writer can draw passages alongside
+the illustrative Examples. Preserve original spelling, punctuation, line
+breaks and emoji. Choose different situations, including how the writer sounds
+when nothing calls for a performance. For publicly shared studies, attribute
+the excerpts in Sources and use writing you can redistribute. An example
+invented to demonstrate a move belongs in Examples.
+
 ### Moves
 
 Each move may show itself in one real line of theirs, in double quotes: a line, never a
@@ -77,6 +104,17 @@ written in the technique:
 - **Point:** Reminder to clean out the office fridge by Friday.
   **Draft:** The draft, on one line or on several, each indented two spaces.
 ```
+
+An example may include one unindented editorial note after a blank line:
+```markdown
+- **Point:** A neighbour asks for more time to return a borrowed book. Say yes.
+  **Draft:** Take your time. A book is a good deal more useful in your hands than on my shelf.
+
+> **Notice:** The sender measures the loan by whether someone is reading the book.
+```
+The note identifies a particular detail and the speaker’s response to it. Keep it
+on one line. It guides a new draft and is separate from both the sender’s material
+and the illustrative reply. Existing Point/Draft examples are valid on their own.
 
 Each is memorable, unmistakably theirs, and uses a different move. A few land a signature,
 where the point is its situation; most are carried by the lens, the moves and the way they

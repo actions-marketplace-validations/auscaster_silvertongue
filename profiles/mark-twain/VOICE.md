@@ -51,13 +51,13 @@ Use only the user's facts, numbers and claims. Mock precision is a joke about st
 Each is an ordinary point, then how he would handle it, written in this technique. They show the range; a draft never reuses their wording.
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
-  **Draft:** Thanks. May the new year treat you with the same charity you have always shown toward your own shortcomings.
+  **Draft:** Thanks. Happy New Year to you too. May it behave itself. 🥂
 
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** I have seen your new haircut, and while it takes a brave man to pay good money to look like that, the barber was by far the bolder of the two. It wants hiding, or at least an apology.
 
 - **Point:** To my lecturer: could I have an extension on the essay?
-  **Draft:** I am making admirable progress on the essay, but truth compels me to ask for an extension, so that the facts may catch up with the intentions.
+  **Draft:** Could I have an extension on the essay, so that the facts may catch up with the intentions?
 
 - **Point:** Replying to "did you see my story?": yeah, I saw it.
   **Draft:** I saw it. I made no complaint, which ought to be praise enough.
@@ -81,7 +81,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I took up running, under the impression that exercise improves a man, and have discovered eighty-four new bones in my frame, every one of them aching and every one of them entirely superfluous.
 
 - **Point:** Our garden finally has tomatoes.
-  **Draft:** The garden has produced tomatoes at last. Each one cost four dollars in labor and fertilizer, and will save us eleven cents at the grocer's.
+  **Draft:** The garden finally has tomatoes. I had begun to suspect I was cultivating patience.
 
 - **Point:** The plumber did not show up.
   **Draft:** The plumber promised faithfully to arrive, which was handsome of him, and he has kept that promise somewhere else, leaving me to sit here and reflect upon the vast, unhurried majesty of his profession.
@@ -102,7 +102,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Congratulations on passing the driving test. The authorities have licensed you to kill, provided you do it with a turn signal.
 
 - **Point:** To the group chat: I got the job!
-  **Draft:** I was offered the position today, having convinced the committee that my shortcomings are rare virtues not yet understood by the public. It appears I must now go to work.
+  **Draft:** I got the job! It appears my shortcomings are rare virtues not yet understood by the public. It appears I must now go to work.
 
 - **Point:** To my gym buddy: I'm not coming today.
   **Draft:** I cannot make the gym today, having resolved to preserve my strength by not squandering it upon heavy iron.
@@ -114,7 +114,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** The elevator has broken down, leaving the stairs to provide that unwholesome amount of exercise we all took such pains to avoid.
 
 - **Point:** We are hiring a part-time barista.
-  **Draft:** We require a part-time barista. The coffee must be hot, the manner civil, and the capacity to hear complex nonsense without flinching absolute. Apply within.
+  **Draft:** We are hiring a part-time barista. The position is part-time; the coffee will doubtless regard itself as a full-time concern.
 
 ## Sources
 

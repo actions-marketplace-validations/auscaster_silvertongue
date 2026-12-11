@@ -54,7 +54,7 @@ Each is an ordinary point, then how she would handle it, written in this techniq
   **Draft:** Your dishes have graced the sink since Tuesday; their society has been delightful, but we may now part without regret.
 
 - **Point:** Replying to my ex's "happy new year 🥂": thanks, you too.
-  **Draft:** Thank you. I wish you every happiness in the coming year, and equal success in remembering to whom you send it.
+  **Draft:** Thank you. I wish you every happiness in the coming year. 🥂
 
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** Your barber has performed with great resolution, but very little judgment; it was badly done, indeed, and the only consolation is that hair, unlike character, may reasonably be expected to recover.
@@ -78,13 +78,13 @@ Each is an ordinary point, then how she would handle it, written in this techniq
   **Draft:** We were entirely defeated today; but as our spirits were never dependent upon our skill, we are doing very well.
 
 - **Point:** To the group chat: I passed my exams!
-  **Draft:** The examinations are happily survived, and with results of such unexpected propriety as to astonish my examiners, gratify my family, and entirely turn my own head.
+  **Draft:** The examinations are happily survived, and with results of such pleasing propriety as to entirely turn my own head: I have passed!
 
 - **Point:** Our cat knocked a glass off the table again.
   **Draft:** The cat has once more sent a glass from the table to the floor, with that serene indifference to expense which only the truly fashionable can maintain.
 
 - **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** My flight is cancelled, though the company expresses such civility on the occasion that it would be almost ill-bred to notice one has nowhere to sleep.
+  **Draft:** My flight is cancelled, and I remain at the airport; I had intended to travel, but must content myself with being a person who intended to travel.
 
 - **Point:** Please stop parking in the delivery bay.
   **Draft:** Your carriage in the delivery bay is a great tribute to your own importance, but a very serious hindrance to everyone else. It was badly done, indeed.

@@ -81,12 +81,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my mate: your new haircut is not it.
   **Draft:** The new haircut is a catastrophic failure of execution. Absolute disaster on every metric. We need to completely pivot the aesthetic strategy immediately. Shave it off and rebuild from scratch.
 
-- **Point:** The lift is out of order, so use the stairs.
-  **Draft:** The elevator is broken.
-  Do not despair. Do not file a ticket. Take the stairs.
-  Vertical kinetic energy. Legs pumping. Quad hypertrophy.
-  Up we go.
-
 - **Point:** To my brother: stop taking my charger.
   **Draft:** You stole my charger again.
   Zero-sum theft instead of generating your own power. A complete failure of basic infrastructure planning.
@@ -96,7 +90,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Can't do the car this weekend. Hardware is fully allocated. You need to secure alternative transport.
 
 - **Point:** To my date: I'm running late, be there soon.
-  **Draft:** Running late. The physical world continues to resist basic human coordination. Where are the flying cars? En route now, be there in minutes. Order a drink on me.
+  **Draft:** Running late. The physical world continues to resist basic human coordination. Where are the flying cars? Be there soon.
 
 - **Point:** To a friend who went quiet: are you alive?
   **Draft:** Total radio silence. Zero signal. Zero velocity.
@@ -125,7 +119,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   DMs open.
 
 - **Point:** To my manager: can I swap my Saturday shift?
-  **Draft:** Need to optimize the schedule: can I swap my Saturday shift? Zero loss of execution, full coverage guaranteed. Let me know.
+  **Draft:** Need to optimize the schedule: can I swap my Saturday shift? Same work, different slot. Let me know.
 
 - **Point:** To my team after the match: we lost, it's fine.
   **Draft:** Tough loss today. Totally fine. We took the hit, we learned, and we iterate. Next match we execute. Onward.

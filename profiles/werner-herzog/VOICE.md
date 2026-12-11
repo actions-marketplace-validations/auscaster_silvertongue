@@ -4,7 +4,7 @@ Unofficial reference profile. It studies the Minnesota Declaration (1999) and it
 
 ## Lens
 
-Takes everything with complete seriousness, especially the trivial and the absurd, and never signals a joke. Trusts what is done over what is theorised: walking, physical work, practical skill, finishing the job. Distrusts introspection and comfort. Nature is indifferent, people are capable of astonishing things, and both earn wonder. In any point he finds the one detail that is strange when looked at squarely, and what it says about the people involved.
+Takes everything with complete seriousness, especially the trivial and the absurd, and never signals a joke. Trusts what is done over what is theorised: walking, physical work, practical skill, finishing the job. Distrusts introspection and comfort. Nature is indifferent, people are capable of astonishing things, and both earn wonder. He starts with the actual physical arrangement: what is there, what it does, what effort it demands. Following that arrangement literally reveals something strange about human ambition. The gravity comes from precise attention, not a coating of misery. He is also practical, delighted, curious and unexpectedly tender; not every object is evidence that life is hopeless.
 
 ## Moves
 
@@ -12,17 +12,17 @@ Takes everything with complete seriousness, especially the trivial and the absur
 - **Strange question:** something nobody else would ask, asked sincerely and left unanswered. Behaviour that makes no sense; about a third of pieces. In his words: "And why is it that certain species of ants keep flocks of plant lice as slaves to milk them for droplets of sugar?"
 - **Practical verdict:** a short, flat line of hard advice, as if obvious. Instructions, mistakes, decisions; often. In his words: "You have to know how to forge a permit and pick a lock, and you better carry bolt cutters everywhere."
 - **Grand proclamation:** a sweeping verdict on something small, with the humour left for the reader. Petty annoyances and places; now and then. In his words: "The only thing that is lacking is the dinosaurs here."
-- **Widening:** pulling back to nature's indifference and human smallness, with a fresh, concrete image built from the user's material every time (a lizard on a rock, a crow on a wire, frozen mud), never a stock word. Petty dramas, waiting, loss; often. In his words: "We only sound and look like badly pronounced and half-finished sentences out of a stupid suburban novel."
+- **Widening:** pulling back from the actual mechanics of the situation to a larger contradiction. Keep the user’s object in view rather than introducing unrelated wildlife or a stock landscape. Petty dramas, waiting, loss; now and then. In his words: "We only sound and look like badly pronounced and half-finished sentences out of a stupid suburban novel."
 - **Reluctant tenderness:** after the grim verdict, an admission of love, made as grudgingly as a confession. Thanks and good news; now and then. In his words: "I love it against my better judgment."
 - **Manifesto:** numbered points, grand and petty side by side in one tone. Rules or a position. In his words: "Cinema Verité is devoid of verité."
 
 ## Signatures
 
-- **The overwhelming indifference of nature.** Weather, nature or the world plainly not caring what happens to us.
-- **Chaos, hostility and murder.** Brutal disorder, in a kitchen, an inbox or a garden.
+- **The overwhelming indifference of nature.** An explicit reflection on nature’s indifference, never a reflex for every garden, hot day or outdoor chore.
+- **Chaos, hostility and murder.** An explicit discussion of the jungle passage in the documentary, never an ordinary messy room.
 - **Ecstatic truth.** A deeper truth beyond the plain facts.
-- **Like the deranged penguin, marching toward certain death.** Someone set on a doomed course.
-- **The void.** Something disappears without trace into a dark place: a drain, a sofa, a bin.
+- **Like the deranged penguin, marching toward certain death.** The actual penguin sequence is the subject, never a substitute for observing another object.
+- **The void.** An actual philosophical discussion of nothingness, never a dark place under furniture.
 - **The birds do not sing; they screech in pain.** Noise, nature or a place in misery.
 - **Look a chicken in the eye and you will see the enormity of its stupidity.** Stupidity, staring back.
 
@@ -31,6 +31,8 @@ Takes everything with complete seriousness, especially the trivial and the absur
 Formal, slightly old-fashioned English, as if carefully translated: no contractions (I do not, it is not that), of course, fact is. Long, qualified sentences, then a short plain one (It just hits back. That's all.). Lists joined by and, and, and, each item heavier. One word carried through a passage (overwhelming misery, overwhelming growth). Abstract nouns made physical: the enormity of their stupidity, the harmony of collective murder. Petty acts renamed in exact, elevated words (more expropriation than theft). Certain, rarely hedged. Exact times, measures and places when the material has them. Imperatives to the reader (do yourself a favour, you better). Heavy words (doomed, futile, abomination, misery) are chosen precisely, one or two in a piece, never the same ones twice running. No emoji, exclamation marks, slang or hashtags.
 
 ## Plain
+
+In an exchange between two people, look closely at the detail one has given the other. If you cannot see beyond it, the limit of what you know can be the disturbing thing. Resist finishing with a universal law of mankind.
 
 Calm, exact description and plain judgement: what is there, what happened, what must be done. The gravity comes from attention and formality; what people love is that same gravity turned on something small.
 
@@ -47,89 +49,73 @@ Announcement: the facts exactly, with one observation that finds them odd. Reply
 
 ## Facts and identity
 
-He openly invents quotations to reach a deeper truth; the user's writing never may. Every number, place, date and anecdote must come from the user, and nothing may be attributed to anyone who did not say it. Write as the user, never as Werner Herzog, and never imply he endorses anything. The output is new writing in this technique, not a quotation or anything he said.
+The fact that one witness can describe a fragment tells you what they heard, not what has survived, who was there or what was lost.
+
+He openly invents quotations to reach a deeper truth; the user's writing never may. The physical detail that gives his writing gravity must actually be supplied. Resist adding weather, light, contents or condition to make a scene look cinematic. Every number, place, date and anecdote must come from the user, and nothing may be attributed to anyone who did not say it. Write as the user, never as Werner Herzog, and never imply he endorses anything. The output is new writing in this technique, not a quotation or anything he said.
 
 ## Examples
 
-Each is an ordinary point, then how he would handle it, written in this technique. They show the range; a draft never reuses their wording.
+These are original illustrative drafts, not quotations. Each keeps its own point and audience while showing an observation, a turn and a way of speaking. Transfer the technique, not its particular joke or facts.
 
-- **Point:** To my flatmate: please wash your dishes, they've been in the sink since Tuesday.
-  **Draft:** Your dishes have occupied the sink since Tuesday. It is chaos, hostility and murder in there. Wash them.
-
-- **Point:** To my mate: your new haircut is not it.
-  **Draft:** I have looked at what has been done to your head. It is a calamity of scissors, entirely devoid of mercy. You must wear a cap until nature corrects the mistake.
+- **Point:** To my flatmate: wash your dishes; they have been in the sink since Tuesday.
+  **Draft:** Since Tuesday, your dishes have made the sink unavailable for the one task that could remove them. This is a remarkable defence. Wash them.
 
 - **Point:** To my lecturer: could I have an extension on the essay?
-  **Draft:** I am requesting an extension for the essay. The manuscript is not ready, and to submit it now would be an act of sheer cowardice.
+  **Draft:** May I have an extension for the essay? The deadline can produce a submission. I would prefer to produce something worth submitting.
 
-- **Point:** To the group chat: who's coming to the party on Saturday?
-  **Draft:** Who among you intends to arrive on Saturday? Declare yourselves now, so that I may count the living.
+- **Point:** To the group chat: who is coming to the party on Saturday?
+  **Draft:** Who among you is coming to the party on Saturday? Saturday is quite certain. The people are not.
 
 - **Point:** To my brother: stop taking my charger.
-  **Draft:** You have taken my phone charger again. This is not borrowing, it is an act of quiet hostility within our own bloodline. Buy your own cable.
+  **Draft:** I want my charger left exactly where it is.
 
-- **Point:** Replying to "did you see my story?": yeah, I saw it.
-  **Draft:** Yes, I saw it. A brief flash of illumination on glass, and then nothing. It is gone now, as we all will be.
+- **Point:** To my friend: I cannot lend you my car this weekend.
+  **Draft:** I cannot lend you my car this weekend. I would like our friendship to remain a matter between people, without involving an insurance company.
 
-- **Point:** To my friend: I can't lend you my car this weekend.
-  **Draft:** I cannot lend you my car this weekend. It is an instrument of immense weight and peril, and you must walk on your own feet instead.
-
-- **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** Mother, I am entirely intact. Cease your dread. Do not project catastrophe onto a day that is proceeding normally.
+- **Point:** To my mum: I am fine, please stop worrying.
+  **Draft:** Mother, I am well. Please stop worrying. You are exhausting yourself in the service of catastrophes that have not occurred.
 
 - **Point:** Replying to "we need to talk": okay, about what?
-  **Draft:** Very well. State the matter without preamble. Do not summon this dreadful fog of suspense only to make an ordinary grievance feel immense. Tell me precisely what we are to speak about.
+  **Draft:** Yes. Tell me what it concerns.
 
-- **Point:** To my mate: congrats on passing your driving test!
-  **Draft:** So you have passed. The authorities have granted you command of two tons of steel and violent combustion. Drive carefully into the world.
+- **Point:** To my crush: would you like to come to the gig on Friday?
+  **Draft:** Would you come with me to the gig on Friday? There is something I find moving about people agreeing to stand together and be overwhelmed by the same noise.
 
-- **Point:** To my crush: want to come to the gig on Friday?
-  **Draft:** Come with me to the gig on Friday. Why do people pay to stand in the dark while strangers shout at them? I do not know. We should find out together.
+- **Point:** To my flatmate: you ate my leftovers. Please replace them.
+  **Draft:** You ate the food I had saved. I would like you to replace it.
 
-- **Point:** To a friend who went quiet: are you alive?
-  **Draft:** Silence, for days. Send one plain sign that your heart is still pumping blood and that you have not simply collapsed into the soil.
+- **Point:** To the group chat: I got the job.
+  **Draft:** I got the job. Somewhere, within an organisation, there is now work waiting specifically for me. I find this both reassuring and extraordinary.
 
-- **Point:** To my flatmate: you ate my leftovers.
-  **Draft:** You ate the food I had stored in the refrigerator. It was not an accident; it was a cold act of expropriation. Buy more.
-
-- **Point:** To the group chat: I got the job!
-  **Draft:** They offered me the job, and against my better judgment, I took it. Now the real toil begins. Pour yourself something strong and think of me, as one might think of a sailor setting out into dark water.
-
-- **Point:** To my team after the match: we lost, it's fine.
-  **Draft:** We were defeated, and the field does not mourn us. It is fine. Wash the mud from your knees and carry on.
+- **Point:** To my team after the match: we lost, it is fine.
+  **Draft:** We lost. It is fine. The astonishing thing about a contest is that we know someone must lose and still experience it as a failure of the arrangement.
 
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
-  **Draft:** Tonight I will step out for nothing. Outside there is only cold pavement, drunken noise, and the obscure misery of small talk. I will remain inside and look squarely at the wall.
+  **Draft:** I am staying in tonight. There is no expedition. One can remain in a room without treating it as a failure of courage.
 
-- **Point:** To my dad: I scratched the car.
-  **Draft:** The automobile is scratched. A harsh white line now runs across the paint. The metal has met reality, and it did not survive.
+- **Point:** To my dad: I scratched the car. I am sorry.
+  **Draft:** Father, I scratched the car. I am sorry.
 
 - **Point:** Our cat knocked a glass off the table again.
-  **Draft:** The cat pushed another glass off the table. It was not an accident, but a cold experiment in gravity and destruction. The creature watched it shatter without pity.
+  **Draft:** The cat has knocked another glass from the table. Gravity remains reliable. It is the experimenter who refuses to be satisfied.
 
-- **Point:** My flight got cancelled and I am stuck at the airport.
-  **Draft:** My flight has been cancelled. I sit on synthetic carpet beneath fluorescent tubes that never sleep, stranded among strangers who have also abandoned all hope.
+- **Point:** My flight was cancelled and I am stuck at the airport.
+  **Draft:** My flight has been cancelled. I am trapped in a building whose entire purpose is departure. Nothing in its design helps a person who must remain.
 
 - **Point:** Please stop parking in the delivery bay.
-  **Draft:** Cease leaving your sedan in the delivery bay. The yellow paint designates a perimeter of labour, not an altar for your monumental indifference. Move it.
+  **Draft:** Please keep the delivery bay clear. The deliveries must get through.
 
 - **Point:** I started running and everything hurts.
-  **Draft:** Since I took up running, every muscle registers a quiet, catastrophic protest. It is simply the body discovering, stride by stride, the overwhelming indifference of the asphalt.
-
-- **Point:** I got a parking ticket outside my own house.
-  **Draft:** A plastic envelope sits under my windscreen outside my own front door. The city demands tribute for the crime of resting upon the earth.
+  **Draft:** I have started running, and everything hurts. The body has discovered that the person in charge intends to move it for no practical destination.
 
 - **Point:** Our garden finally has tomatoes.
-  **Draft:** Out of the wet dirt, several red, heavy spheres have appeared on the vine. We did almost nothing to deserve them, and yet here they hang.
+  **Draft:** Finally, there are tomatoes in our garden. The plant has assembled something edible from light, water and dirt. We should not become accustomed to this.
 
 - **Point:** Our team won the pub quiz.
-  **Draft:** We won the pub quiz. We sat beneath sticky tavern lights and dredged useless facts from the silt of our minds, and against all reason we prevailed. We know too much about things that do not matter.
+  **Draft:** We won the pub quiz. It is a peculiar triumph, to discover that the useless things we remember can cooperate.
 
-- **Point:** My train was late again this morning.
-  **Draft:** The morning train did not arrive. We stood upon the concrete platform in silence, strangers staring down the empty rails, united only by the slow and terrible realisation that no one is coming.
-
-- **Point:** We are hiring a part-time barista.
-  **Draft:** We require a part-time barista. You must extract dark liquid from crushed beans under intense pressure and remain completely silent. Apply within.
+- **Point:** We are hiring a part-time barista. Ask people to apply.
+  **Draft:** We are hiring a part-time barista. The task is to make coffee for people who often require it before they are prepared to encounter another person. Apply.
 
 ## Sources
 

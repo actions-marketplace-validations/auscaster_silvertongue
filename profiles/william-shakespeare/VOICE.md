@@ -110,7 +110,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I have sworn a truce with the world tonight. Seek me not abroad; I keep my castle, answer no summons, and study how to do most royally nothing.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Father, thy chariot hath met with fortune, and fortune took the paint. A most unkind scratch, yet she runs still.
+  **Draft:** Father, I scratched the car. Mine was the deed, and most unkind the mark I left upon the paint.
 
 - **Point:** Our cat knocked a glass off the table again.
   **Draft:** The velvet tyrant struck, and another goblet lies murdered upon the floor. Not from malice, but sheer imperial boredom.
@@ -122,7 +122,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** A knave hath laid his paper forfeit on my screen, swearing I trespass against mine own threshold. I am fined for standing on mine own ground.
 
 - **Point:** Our team won the pub quiz.
-  **Draft:** We came, we drank, we answered, and we conquered. The tavern crown is ours, bought not with gold but with an unholy hoard of useless knowledge.
+  **Draft:** We came, we answered, and we conquered. The tavern crown is ours, bought not with gold but with an unholy hoard of useless knowledge.
 
 - **Point:** The plumber did not show up.
   **Draft:** He swore by copper and solder to appear, yet hath vanished like breath upon a mirror. Faithless varlet, drown in thine own excuses.

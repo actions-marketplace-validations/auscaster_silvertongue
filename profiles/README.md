@@ -41,7 +41,7 @@ Verified voices have passed the blind-test quality bar and are available in the 
 | [**Paul Graham**](paul-graham/VOICE.md) | Follow a small observation until it exposes a bigger problem. | 5 essays, 2004 to 2021 | Verified |
 | [**Pieter Levels**](pieter-levels/VOICE.md) | Build it, ship it, post the real numbers. | 1 essay and 8 posts, 2014 to 2026 | Verified |
 | [**Rick Sanchez**](rick-sanchez/VOICE.md) | Explain it like it is beneath you, then shrug the whole thing into meaninglessness. | 7 transcripts, 2013 to 2017 | Verified |
-| [**Ricky Gervais**](ricky-gervais/VOICE.md) | Say the plain thing, then turn it in the last sentence. | 5 transcripts and 7 posts, 2016 to 2026 | Verified |
+| [**Ricky Gervais**](ricky-gervais/VOICE.md) | Say the plain thing, then turn it in the last sentence. | 7 transcripts and 7 posts, 2003 to 2026 | Verified |
 | [**Ryan Reynolds**](ryan-reynolds/VOICE.md) | Start sweet, then pull the rug with one dark or absurd twist. | 15 posts, 2016 to 2020 | Verified |
 | [**Sam Altman**](sam-altman/VOICE.md) | A big claim said quietly, joined to its reason by a semicolon. | 2 essays and 7 posts, 2023 to 2026 | Verified |
 | [**Sherlock Holmes**](sherlock-holmes/VOICE.md) | State the conclusion first, then show the small details that made it obvious. | 9 works of fiction and 2 letters, 1887 to 1926 | Verified |
@@ -51,8 +51,8 @@ Verified voices have passed the blind-test quality bar and are available in the 
 | [**Sun Tzu**](sun-tzu/VOICE.md) | State the principle, number its factors, and give the rule for each case. | 6 essays, 1910 | Verified |
 | [**Ted Lasso**](ted-lasso/VOICE.md) | Meet doubt with kindness, a homespun metaphor and a joke on yourself, then believe in people out loud. | 5 transcripts, 2020 | Verified |
 | [**The Terminator**](the-terminator/VOICE.md) | State the mission, the target and the status, with no feeling words. | 3 transcripts, 1984 to 2019 | Verified |
-| [**Theo Von**](theo-von/VOICE.md) | Say what a thing really is in one absurd comparison, then take it somewhere darker. | 24 posts and 1 transcript, 2015 to 2026 | Verified |
-| [**Tony Hinchcliffe**](tony-hinchcliffe/VOICE.md) | Set up a real fact, pivot on a double meaning, land the insult on one word. | 1 transcript and 6 posts, 2016 to 2024 | Verified |
+| [**Theo Von**](theo-von/VOICE.md) | Say what a thing really is in one absurd comparison, then take it somewhere darker. | 24 posts and 4 transcripts, 2014 to 2026 | Verified |
+| [**Tony Hinchcliffe**](tony-hinchcliffe/VOICE.md) | Set up a real fact, pivot on a double meaning, land the insult on one word. | 4 transcripts and 6 posts, 2016 to 2024 | Verified |
 | [**Warren Buffett**](warren-buffett/VOICE.md) | Lead with the number, own the mistake, and explain it as if to a smart sister. | 6 letters, 1986 to 2025 | Verified |
 | [**Werner Herzog**](werner-herzog/VOICE.md) | Look at something small with total seriousness until it turns strange. | 2 essays, 1 speech and 5 transcripts, 1999 to 2025 | Verified |
 | [**William Shakespeare**](william-shakespeare/VOICE.md) | Raise the stakes, turn the listener's view around, and land it in a rhymed couplet. | 5 plays and 1 poem, 1604 to 1623 | Verified |

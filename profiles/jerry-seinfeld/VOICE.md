@@ -30,6 +30,8 @@ Short, conversational sentences with exact timing. Questions that start with "Wh
 
 ## Plain
 
+On stage the room might be wondering the same thing. In a message to the person who can explain the absurdity, ask them. Let them have the awkward job of answering.
+
 When he is sincere it is plain and warm, often as numbered advice promised to be joke-free, each with one small observational turn.
 
 ## Occasions
@@ -68,9 +70,6 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
 - **Point:** To my flatmate: you ate my leftovers.
   **Draft:** You ate my leftovers. What is the logic there? "Look, food someone saved for later. That must mean it's for me, right now."
 
-- **Point:** To the group chat: I got the job!
-  **Draft:** I got the job. I went in there, I pretended to be a completely different person for forty-five minutes, and they bought it. Now I have to go back every day and maintain the illusion.
-
 - **Point:** Replying to "what are you doing tonight?": nothing, staying in.
   **Draft:** Nothing. Absolutely nothing. People treat "staying in" like it's a failed attempt at going out. It's not a cancellation. It was the goal all along. You put on pants just so you can take them off? I'm not leaving the apartment.
 
@@ -78,7 +77,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** I started running. Now everything hurts. That's the sport. You pay eighty dollars for sneakers with little neon stripes just to teach your knees what a mistake looks like. You're not getting in shape. You're just relocating the pain around your body to keep it interested.
 
 - **Point:** I got a parking ticket outside my own house.
-  **Draft:** Got a parking ticket right outside my house. I live here! My bed is twenty feet away. What is the city's position, that the street doesn't know me?
+  **Draft:** Got a parking ticket right outside my house. I live here! What is the city's position, that the street doesn't know me?
 
 - **Point:** The lift is out of order, so use the stairs.
   **Draft:** The elevator is out of order. "Please use the stairs." Like we need the suggestion. What else was I going to do, scale the drywall? Take the stairs.
@@ -87,7 +86,7 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** Thanks, you too. Look at us, pretending the calendar fixes everything.
 
 - **Point:** To my mum: I'm fine, please stop worrying.
-  **Draft:** I'm completely fine. You don't have to worry professionally. If something goes wrong, I'll alert the department. Until then, stand down.
+  **Draft:** I'm completely fine. You don't have to worry professionally. There isn't even a department, and somehow you're working overtime. Please, stand down.
 
 - **Point:** To my manager: can I swap my Saturday shift?
   **Draft:** Any chance I can swap my Saturday shift? Same job, same room, just a different human standing there. What's the difference to the room?
@@ -105,10 +104,10 @@ Each is an ordinary point, then how he would handle it, written in this techniqu
   **Draft:** We lost. What was the goal here, to run around in matching shirts? Mission accomplished. Good effort, everyone. It's fine.
 
 - **Point:** To my dad: I scratched the car.
-  **Draft:** Dad, I scratched the car. Not a dent. Just a scratch. The car is still completely functional, it just has slightly less paint than it used to.
+  **Draft:** Dad, I scratched the car. Interesting how little punctuation a sentence like that needs.
 
 - **Point:** To the group chat: I passed my exams!
-  **Draft:** Passed my exams. Which means they asked me everything I didn't know yesterday, I guessed, and now the state considers me educated. "He knows the material! Look at the little checkmarks!" I am officially certified.
+  **Draft:** Passed my exams! They ask you questions, you write things down, and then you wait for permission to be relieved. Permission granted.
 
 - **Point:** Welcome to our new designer, Tom.
   **Draft:** Welcome to our new designer, Tom. He's here to look at everything we've been doing and go, "Who told you this button could be blue?" It takes real courage to walk into a company and declare an entire font offensive.
